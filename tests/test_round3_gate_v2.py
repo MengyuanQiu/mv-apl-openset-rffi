@@ -69,10 +69,11 @@ class Round3GateTests(unittest.TestCase):
             out_dir = Path(tmp) / "t01_out"
             t01.main(["--mode", "public", "--out-dir", str(out_dir)])
             for fn in (
-                "t01_18cluster_paired_ci.csv",
+                "t01_18cluster_paired_bootstrap.csv",
+                "t01_18cluster_paired_bootstrap.json",
                 "t01_variance_decomposition.csv",
-                "t01_per_view_breakdown.csv",
-                "t01_per_split_breakdown.csv",
+                "t01_per_view_summary.csv",
+                "t01_per_split_summary.csv",
                 "t01_manifest.json",
             ):
                 self.assertTrue((out_dir / fn).is_file(), msg="Missing {}".format(fn))
