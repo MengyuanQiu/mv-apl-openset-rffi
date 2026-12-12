@@ -1,0 +1,493 @@
+{
+  "schema_version": "rfexp-run-validation-v1",
+  "smoke": false,
+  "status": "PASS",
+  "runs": [
+    {
+      "run_dir": "artifacts/runs/drone/aopl/seed_2024",
+      "dataset": "drone",
+      "method": "aopl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 1569,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/aopl/seed_3407",
+      "dataset": "drone",
+      "method": "aopl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 1569,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/aopl/seed_42",
+      "dataset": "drone",
+      "method": "aopl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 1569,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/arpl/seed_2024",
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 3138,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/arpl/seed_3407",
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 3138,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/arpl/seed_42",
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 3138,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/ce/seed_2024",
+      "dataset": "drone",
+      "method": "ce",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 3138,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/ce/seed_3407",
+      "dataset": "drone",
+      "method": "ce",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 3138,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/ce/seed_42",
+      "dataset": "drone",
+      "method": "ce",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 3138,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/mvapl/seed_2024",
+      "dataset": "drone",
+      "method": "mvapl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 1569,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/mvapl/seed_3407",
+      "dataset": "drone",
+      "method": "mvapl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 1569,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/drone/mvapl/seed_42",
+      "dataset": "drone",
+      "method": "mvapl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 1569,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/aopl/seed_2024",
+      "dataset": "robyns",
+      "method": "aopl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 5556,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/aopl/seed_3407",
+      "dataset": "robyns",
+      "method": "aopl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 5556,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/aopl/seed_42",
+      "dataset": "robyns",
+      "method": "aopl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 5556,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/arpl/seed_2024",
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 11112,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/arpl/seed_3407",
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 11112,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/arpl/seed_42",
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 11112,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/ce/seed_2024",
+      "dataset": "robyns",
+      "method": "ce",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 11112,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/ce/seed_3407",
+      "dataset": "robyns",
+      "method": "ce",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 11112,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/ce/seed_42",
+      "dataset": "robyns",
+      "method": "ce",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 11112,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/mvapl/seed_2024",
+      "dataset": "robyns",
+      "method": "mvapl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 5556,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/mvapl/seed_3407",
+      "dataset": "robyns",
+      "method": "mvapl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 5556,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/robyns/mvapl/seed_42",
+      "dataset": "robyns",
+      "method": "mvapl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 5556,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/aopl/seed_2024",
+      "dataset": "wisig",
+      "method": "aopl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 12750,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/aopl/seed_3407",
+      "dataset": "wisig",
+      "method": "aopl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 12750,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/aopl/seed_42",
+      "dataset": "wisig",
+      "method": "aopl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 12750,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/arpl/seed_2024",
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 25500,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/arpl/seed_3407",
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 25500,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/arpl/seed_42",
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 25500,
+      "scorers": [
+        "arpl_native",
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/ce/seed_2024",
+      "dataset": "wisig",
+      "method": "ce",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 25500,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/ce/seed_3407",
+      "dataset": "wisig",
+      "method": "ce",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 25500,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/ce/seed_42",
+      "dataset": "wisig",
+      "method": "ce",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 25500,
+      "scorers": [
+        "cosine",
+        "mahalanobis"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/mvapl/seed_2024",
+      "dataset": "wisig",
+      "method": "mvapl",
+      "seed": 2024,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 12750,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/mvapl/seed_3407",
+      "dataset": "wisig",
+      "method": "mvapl",
+      "seed": 3407,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 12750,
+      "scorers": [
+        "cosine"
+      ]
+    },
+    {
+      "run_dir": "artifacts/runs/wisig/mvapl/seed_42",
+      "dataset": "wisig",
+      "method": "mvapl",
+      "seed": 42,
+      "status": "PASS",
+      "failures": [],
+      "train_epochs": 200,
+      "score_rows": 12750,
+      "scorers": [
+        "cosine"
+      ]
+    }
+  ]
+}

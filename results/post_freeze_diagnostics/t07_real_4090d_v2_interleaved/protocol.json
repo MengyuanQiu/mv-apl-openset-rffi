@@ -1,0 +1,47 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4090 D, 595.71.05, 24564 MiB",
+  "python": "3.10.8",
+  "torch": "2.1.2+cu118",
+  "cuda": "11.8",
+  "cudnn": 8700,
+  "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "split": "s0",
+  "query_view": "A",
+  "seed": 42,
+  "real_query_pool": 2000,
+  "checkpoint_refs": {
+    "A2": {
+      "checkpoint": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A2_sampler_aug_ce_no_pos/split_s0/heldout_A/seed_042/final_model.pt",
+      "calibration_count": 1440,
+      "q05_threshold": 0.9730805933475495,
+      "base_prototypes": 6,
+      "embedding_dim": 512,
+      "parity_packets": 32
+    },
+    "A5": {
+      "checkpoint": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_A/seed_042/final_model.pt",
+      "calibration_count": 1440,
+      "q05_threshold": 0.986565700173378,
+      "base_prototypes": 6,
+      "embedding_dim": 512,
+      "parity_packets": 32
+    }
+  },
+  "precision": "FP32, TF32 disabled on CUDA",
+  "host_memory": "pageable",
+  "cpu_threads": 1,
+  "warmup": 30,
+  "repetitions": 150,
+  "interleaved": true,
+  "interleave_schedule": "even repetitions run A2 then A5; odd repetitions run A5 then A2; both models stay resident in CUDA memory",
+  "prototype_counts": [
+    6,
+    12,
+    100
+  ],
+  "prototype_bank_construction": "P=6 uses exact 6 residential class prototypes; P=12 and P=100 append P-6 deterministic L2-normalized real residential packet embeddings sampled via np.linspace(0, len(raw)-1, P-6, dtype=int)",
+  "scorer": "T02 learned cosine identity plus operational cosine q05 accept/reject",
+  "scope": "normalized host tensor through identity/reject on CPU; excludes disk, packet capture, preprocessing, checkpoint loading, prototype building and calibration",
+  "method": "wall-clock p50, p95, p99 and mean; component measurements synchronized separately from end-to-end; no pipelining",
+  "formal": true
+}

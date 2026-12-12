@@ -1,0 +1,43 @@
+{
+  "schema_version": "rfexp-p5-ce-aug-sensitivity-v1",
+  "status": "PASS",
+  "stage": "screen",
+  "weights": [
+    "0.00",
+    "0.25",
+    "0.50"
+  ],
+  "seeds": [
+    42
+  ],
+  "decision": {
+    "values": {
+      "robyns_cross_day_closed_delta": 0.03184041495337153,
+      "robyns_fine_auroc_delta": -0.002167749626817872,
+      "drone_d0_auroc_delta": -0.010139985642498406,
+      "drone_d0_fpr95_delta": 0.008928571428571397,
+      "drone_d1_closed_delta": -0.03982828253558168,
+      "wisig_w0_closed_delta": -0.07100000000000006,
+      "wisig_w0_auroc_delta": -0.03661899999999996,
+      "equal_dataset_closed_delta": -0.008802412797703975,
+      "equal_dataset_auroc_delta": -0.004234241079979794
+    },
+    "checks": {
+      "robyns_closed_gain": true,
+      "robyns_auroc_guard": true,
+      "drone_d0_auroc_guard": true,
+      "drone_d0_fpr95_guard": true,
+      "drone_d1_closed_guard": false,
+      "wisig_w0_closed_guard": false,
+      "wisig_w0_auroc_guard": false,
+      "global_closed_guard": true,
+      "global_auroc_guard": true
+    },
+    "pass": false
+  },
+  "proceed_to_replication": false,
+  "eligible_for_liverpool_validation": false,
+  "stop_weight_search": true,
+  "query_selects_checkpoint": false,
+  "no_additional_weight_allowed": true
+}

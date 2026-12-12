@@ -1,0 +1,121 @@
+{
+  "split_version": "mvapl-external-v1",
+  "generated_at_utc": "2026-08-30T02:21:18.406744+00:00",
+  "generation": {
+    "drone": {
+      "file_rows": 4690,
+      "window_rows": 113312,
+      "file_partition_counts": {
+        "known_query": 1004,
+        "train": 1332,
+        "prototype": 320,
+        "val": 320,
+        "guard_excluded": 72,
+        "unknown_query_background": 62,
+        "excluded_unknown_source": 1077,
+        "unknown_query_device": 503
+      }
+    },
+    "robyns": {
+      "preamble_rows": 95328,
+      "source_frames": 13756,
+      "target_frames": 3465,
+      "unknown_source_frame_cap_per_device": 95
+    },
+    "wisig": {
+      "packet_rows": 22750,
+      "domain_counts": {
+        "W0_source": 11500,
+        "W1_receiver": 2250,
+        "W2_time_1": 2250,
+        "W3_time_2": 2250,
+        "W4_time_3": 2250,
+        "W5_joint": 2250
+      },
+      "partition_counts": {
+        "train": 8000,
+        "val": 1000,
+        "prototype": 1000,
+        "known_query": 8500,
+        "unknown_query_device": 4250
+      }
+    }
+  },
+  "audits": {
+    "drone": {
+      "rows": 113312,
+      "unique_sample_ids": 113312,
+      "duplicate_sample_ids": 0,
+      "unique_groups": 3541,
+      "groups_crossing_partitions": 0,
+      "unknown_samples_in_train_val_prototype": 0,
+      "partition_counts": {
+        "train": 42624,
+        "val": 10240,
+        "prototype": 10240,
+        "known_query": 32128,
+        "unknown_query_device": 16096,
+        "unknown_query_background": 1984
+      },
+      "domain_counts": {
+        "D_source_indoor": 63104,
+        "D0_indoor_block": 9952,
+        "D1_indoor_to_OUT": 38272,
+        "D1_background": 1984
+      },
+      "device_count": 19
+    },
+    "robyns": {
+      "rows": 95328,
+      "unique_sample_ids": 95328,
+      "duplicate_sample_ids": 0,
+      "unique_groups": 11916,
+      "groups_crossing_partitions": 0,
+      "unknown_samples_in_train_val_prototype": 0,
+      "partition_counts": {
+        "unknown_query_hardware": 12168,
+        "train": 36000,
+        "prototype": 5952,
+        "known_query": 24216,
+        "val": 8928,
+        "unknown_query_device_fine": 8064
+      },
+      "domain_counts": {
+        "R0_same_day": 16728,
+        "R_source": 50880,
+        "R1_cross_day": 27720
+      },
+      "device_count": 22
+    },
+    "wisig": {
+      "rows": 22750,
+      "unique_sample_ids": 22750,
+      "duplicate_sample_ids": 0,
+      "unique_groups": 22750,
+      "groups_crossing_partitions": 0,
+      "unknown_samples_in_train_val_prototype": 0,
+      "partition_counts": {
+        "train": 8000,
+        "val": 1000,
+        "prototype": 1000,
+        "known_query": 8500,
+        "unknown_query_device": 4250
+      },
+      "domain_counts": {
+        "W0_source": 11500,
+        "W1_receiver": 2250,
+        "W2_time_1": 2250,
+        "W3_time_2": 2250,
+        "W4_time_3": 2250,
+        "W5_joint": 2250
+      },
+      "device_count": 150
+    }
+  },
+  "hard_failures": {},
+  "status": "PASS",
+  "limitations": [
+    "Drone source train/val/prototype are disjoint files and guarded time blocks but share coarse device-scene recordings.",
+    "Full content hashing of all raw Drone files is deferred because it requires reading the complete multi-tens-of-GB corpus."
+  ]
+}

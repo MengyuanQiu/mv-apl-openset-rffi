@@ -1,0 +1,344 @@
+{
+  "schema_version": "rfexp-p4-confirmation-freeze-v1",
+  "status": "frozen",
+  "candidate": "no_augmented_ce",
+  "universal_decision": "rejected",
+  "dataset_specific_decision": {
+    "robyns": "retain_as_mechanistic_ablation",
+    "drone": "regresses",
+    "wisig": "regresses"
+  },
+  "global_case_weighted": {
+    "closed_macro_delta": -0.05468694223414345,
+    "auroc_delta": -0.028377064135475402,
+    "fpr95_delta": 0.02680920726107147,
+    "oscr_delta": -0.05486103654111526
+  },
+  "equal_dataset_weighted": {
+    "closed_macro_delta": -0.04404255302328414,
+    "auroc_delta": -0.024567529723813535,
+    "fpr95_delta": 0.03509167963032536,
+    "oscr_delta": -0.046795681558146035
+  },
+  "next_experiment": {
+    "parameter": "training.methods.mvapl.ce_aug_weight",
+    "fixed_value": 0.25,
+    "existing_endpoints": [
+      0.0,
+      0.5
+    ],
+    "stop_if_global_guardrail_fails": true
+  },
+  "run_audits": [
+    {
+      "dataset": "drone",
+      "seed": 42,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_42/run_manifest.json",
+          "size_bytes": 1307,
+          "sha256": "5870e11bc9e49cfabc27646f5512ddcab9eef5db5319a1edc46abadb16c4ca05"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_42/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_42/metrics_by_domain.json",
+          "size_bytes": 9814,
+          "sha256": "449187db3aef02e6bfbbe6475df3538b5624c9460d043d24f3b4163623a7fec7"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_42/train_metrics.csv",
+          "size_bytes": 34199,
+          "sha256": "de16aa2bc224fa2ce09cca64ba4c3f17447e82223db6fca3700e0719a4dd6c58"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_42/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "9e19fe6287976d8cbe3c870ce0289ba985c22d50c63896cc1eb93817434c7ea0"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "seed": 2024,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_2024/run_manifest.json",
+          "size_bytes": 1311,
+          "sha256": "8908947e5d5644b0ba54c9269b38ddbc69b489b776c2974878ea15ed87892fba"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_2024/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_2024/metrics_by_domain.json",
+          "size_bytes": 9765,
+          "sha256": "afffab73b16750f511ac2dc5c1e402277dc3be4e7076668830552a13258e34f9"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_2024/train_metrics.csv",
+          "size_bytes": 34194,
+          "sha256": "c77e0e1f3c0498264fcd1a2d2a42547545fda0c1a9c6084229b66eb5ff1e4142"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_2024/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "81bc39629a1f8730cbdaff3a87c77815809f6279faba0569136a23ac9978a670"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "seed": 3407,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_3407/run_manifest.json",
+          "size_bytes": 1311,
+          "sha256": "a18870e67cb8f845cf506558b9b55f08ebc88fb7982e0d262449c02628bcba01"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_3407/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_3407/metrics_by_domain.json",
+          "size_bytes": 9820,
+          "sha256": "46c9580d257c5d5238e44fa1cfb82b9d5bbf1fda3e809c3a5e8f455e19aa51c6"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_3407/train_metrics.csv",
+          "size_bytes": 34193,
+          "sha256": "762966f59c59ed6b427b2c60939e44f79bc96d432b6905fd4e5163ff10c681bb"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/drone/mvapl/seed_3407/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "e4978076a6ce764e3e6defef6b06c70531b4242f64fb8eb48970c318d99a82fc"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "seed": 42,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_42/run_manifest.json",
+          "size_bytes": 1352,
+          "sha256": "fcb8c535dc9e0196bf4b9ada5a94b17faaeaacecb1476efb133c240169b96326"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_42/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_42/metrics_by_domain.json",
+          "size_bytes": 12953,
+          "sha256": "f6d874a0cb52428f64c51be116e78d6a7f380831beeb5fcb2341f6654fdca8d9"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_42/train_metrics.csv",
+          "size_bytes": 33875,
+          "sha256": "c66bad71c95dfdde22648b7b05dc4463471fbcfb85ff8e1d5f445dbbc32b0176"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_42/final_model.pt",
+          "size_bytes": 4456578,
+          "sha256": "c3a2187098f87cb0f2f6916f5656f71dfaf3f103453e5cee013282e2378a9a07"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "seed": 2024,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_2024/run_manifest.json",
+          "size_bytes": 1357,
+          "sha256": "13ae9011eda0da5874b701b8d376f5bea0f15b351f964bd2ec00846fc6ba9f1f"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_2024/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_2024/metrics_by_domain.json",
+          "size_bytes": 12951,
+          "sha256": "7b3d8a89169f8a5193193ceecc2ca2e1f8bbebfddbcc534ed025941d6cbba437"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_2024/train_metrics.csv",
+          "size_bytes": 33813,
+          "sha256": "becc61b0ca827332057ca8d94b52a6353d1094e233320a0637b09f56a004bf75"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_2024/final_model.pt",
+          "size_bytes": 4456578,
+          "sha256": "4524a6d16d71d4dd49bef1bc91445ef81b151304f6ba689163e831f2ee597e5b"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "seed": 3407,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_3407/run_manifest.json",
+          "size_bytes": 1357,
+          "sha256": "7edafe1512693dca15603fb9f4c0f23e422422c7cb64c82c0be60cd2d04f66b3"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_3407/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_3407/metrics_by_domain.json",
+          "size_bytes": 12943,
+          "sha256": "bed88f10a65b0e921a041c74620638f3bfe6a0a6527e677c7003065c4ad84a1b"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_3407/train_metrics.csv",
+          "size_bytes": 33887,
+          "sha256": "cbce031fac359d6326cf2809506c467b96ff5de1a127ac5f14f0dc4e75c75735"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/robyns/mvapl/seed_3407/final_model.pt",
+          "size_bytes": 4456578,
+          "sha256": "63cba8ee56e5597e054d4b96c4966bed0e5b57bfffc016341adb4375d0f818ed"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "seed": 42,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_42/run_manifest.json",
+          "size_bytes": 2483,
+          "sha256": "c1bfa10919d3b4b70926f6548624f9bbd22330317a8a5de62e046a26a110cdd5"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_42/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_42/metrics_by_domain.json",
+          "size_bytes": 18282,
+          "sha256": "e2958010693447f2ecdf7bc8cdf466ec8ee89d15d9e5132d2d81ccf0b049fd0b"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_42/train_metrics.csv",
+          "size_bytes": 33017,
+          "sha256": "eb331d645c06169e6ae70b5cfd6f49e7cec6e08cd941f89e904fba6f2c795850"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_42/final_model.pt",
+          "size_bytes": 4638402,
+          "sha256": "be4d4b3bd10b4ac556f7e1815778fa51a865d5a2b4925b5a2c9638b68ce7618c"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "seed": 2024,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_2024/run_manifest.json",
+          "size_bytes": 2487,
+          "sha256": "950bf04cbc5fe1b948219d91f9bd66c1955c519819d3ad07fe24007c17b51fb5"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_2024/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_2024/metrics_by_domain.json",
+          "size_bytes": 18036,
+          "sha256": "32be594e1b1431c9f8c23cce8481d8ffef899bf8dc64099a06d96d5b10715837"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_2024/train_metrics.csv",
+          "size_bytes": 33098,
+          "sha256": "3c80963ae17dfe3e6f7c21e65d704e257f3d898fb9e359f14d09071fdf05b4b7"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_2024/final_model.pt",
+          "size_bytes": 4638402,
+          "sha256": "46b4ef517f40560f46bbb1addc6c5a8f276c00d0f5b493a4f4df6b481b9d2ad1"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "seed": 3407,
+      "status": "PASS",
+      "files": [
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_3407/run_manifest.json",
+          "size_bytes": 2487,
+          "sha256": "872a44a52413529cc55692454810de808ab32f42c6413c2a5c753fd8ec50dc54"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_3407/resolved_config.yaml",
+          "size_bytes": 3023,
+          "sha256": "eca7133ccbd1821f6daa9252a3195f86f6024f7a95d912955a0e3ac4d15a3291"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_3407/metrics_by_domain.json",
+          "size_bytes": 18359,
+          "sha256": "e3313051506768785da36d1dc59b851d16d56c835cd5df43fafc38515a052e08"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_3407/train_metrics.csv",
+          "size_bytes": 33215,
+          "sha256": "28b57366eab53c25cd09bd6df4dce5d3d688c517ec15d13e152d60bd29e00325"
+        },
+        {
+          "path": "artifacts/p4_ablation_runs/no_augmented_ce/wisig/mvapl/seed_3407/final_model.pt",
+          "size_bytes": 4638402,
+          "sha256": "d2b2bd126dbe6811709b5141637ce735a8381dc563a72d9a68c47642839e715b"
+        }
+      ]
+    }
+  ],
+  "result_files": [
+    {
+      "path": "artifacts/results/p4_causal_confirmation_analysis_v1.json",
+      "size_bytes": 12109,
+      "sha256": "2e7e96009228568a087823f94c0ad8632c9a1c3cc6d23787d0717bc820554608"
+    },
+    {
+      "path": "artifacts/results/p4_causal_confirmation_detail_v1.csv",
+      "size_bytes": 33868,
+      "sha256": "e2e0f885c97fedb70f9bb8561847a16e84db9ad2e6abe18289cd7d86ddae7614"
+    },
+    {
+      "path": "artifacts/results/p4_wisig_head_alignment_v1.csv",
+      "size_bytes": 888,
+      "sha256": "da6315b1f116eb744d66921c58ca5d0601cb5535fa2a4d741054208b8eef06cc"
+    },
+    {
+      "path": "p4_confirmation_result_analysis_v1.md",
+      "size_bytes": 1997,
+      "sha256": "e160c6d8ad164f74be76769ef8911017ac2986ee98076ea6a8bb85b3c611672f"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+schema_version: rfbench-h5-v1
+preprocessing: preprocessing_v1.yaml
+
+manifests:
+  drone: drone_manifest_v1.csv
+  robyns: robyns_manifest_v1.csv
+  wisig: wisig_manifest_v1.csv
+
+outputs:
+  drone: artifacts/h5/drone_rfb_dir_v1.h5
+  robyns: artifacts/h5/robyns_lora22_v1.h5
+  wisig: artifacts/h5/wisig_manytx_v1.h5
+
+datasets:
+  drone:
+    name: DroneRFb-DIR
+    signal_length: 8192
+    primary_group: mat_file
+  robyns:
+    name: Robyns-LoRa22-1MSPS
+    signal_length: 1024
+    primary_group: frame
+    fields: [preamble]
+  wisig:
+    name: WiSig-ManyTx
+    signal_length: 256
+    primary_group: packet
+    equalized_index: 0
+
+normalization:
+  mode: instance_zscore_per_iq_channel
+  epsilon: 1.0e-6
+
+storage:
+  compression: lzf
+  compression_level: 4
+  chunk_samples: 32
+  write_batch_size: 64
+  atomic_partial_suffix: .partial

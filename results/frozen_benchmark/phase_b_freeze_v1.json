@@ -1,0 +1,690 @@
+{
+  "schema_version": "rfexp-phase-b-freeze-v1",
+  "status": "frozen",
+  "run_count": 9,
+  "matrix": {
+    "datasets": [
+      "drone",
+      "robyns",
+      "wisig"
+    ],
+    "method": "arpl",
+    "seeds": [
+      42,
+      2024,
+      3407
+    ]
+  },
+  "validation": {
+    "status": "PASS",
+    "formal_run_count": 36
+  },
+  "code_and_config": [
+    {
+      "path": "rfexp/__init__.py",
+      "size_bytes": 100,
+      "sha256": "85a69fe6627a75f61ed930f290d8a1b2807f99c916a661b566f28f1df09472bf"
+    },
+    {
+      "path": "rfexp/augment.py",
+      "size_bytes": 4088,
+      "sha256": "66c2d91c88e0d088e418022e77f7e5276a2acc686333fb73a30431a4e1bfcbc2"
+    },
+    {
+      "path": "rfexp/collect.py",
+      "size_bytes": 4796,
+      "sha256": "5160a54bbc9a03508aa79a2e80821a478a4f3c76bc2711fb0f11554200f1faa8"
+    },
+    {
+      "path": "rfexp/config.py",
+      "size_bytes": 1594,
+      "sha256": "b7ffcaf24a2cf8953d6186467eec21aad8d9624741778adca16380737dc29ab2"
+    },
+    {
+      "path": "rfexp/data.py",
+      "size_bytes": 12191,
+      "sha256": "fdfa0e871b1ba8c530680e83b055a70c60100eed5c60afd04c0df70b5b6751a6"
+    },
+    {
+      "path": "rfexp/environment.py",
+      "size_bytes": 1183,
+      "sha256": "c9a6a5d63048364b8603a3502014e90d2fe8a7b0cfff97de0517f93c9f712690"
+    },
+    {
+      "path": "rfexp/evaluate.py",
+      "size_bytes": 17276,
+      "sha256": "79507d16a046421f993de63a0dfecc2728726927c0885b1a70456eb3af062ea9"
+    },
+    {
+      "path": "rfexp/losses.py",
+      "size_bytes": 5435,
+      "sha256": "1488dbdee3049e1783552a19c21e42037d7135a58b24255ff30a35515750d7b0"
+    },
+    {
+      "path": "rfexp/metrics.py",
+      "size_bytes": 4804,
+      "sha256": "29c0a4918d3cffcbb2081e82a22137677b1bdfecd96a3336db55f10d5e31e61b"
+    },
+    {
+      "path": "rfexp/models.py",
+      "size_bytes": 6349,
+      "sha256": "827bf713407fce414f82f7b2f2a237572dc242010fbdfa152abd59202dfcc95f"
+    },
+    {
+      "path": "rfexp/train.py",
+      "size_bytes": 21956,
+      "sha256": "543615fcd1e19c15b02f3a1d865dc1375eab8c98ea44cfea6bafe888d2190432"
+    },
+    {
+      "path": "rfexp/utils.py",
+      "size_bytes": 4628,
+      "sha256": "88e5ebf2761ddedd701ead8be35057a370abfea8bd882b978513af4e5f86e4e3"
+    },
+    {
+      "path": "rfexp/validate_run.py",
+      "size_bytes": 6942,
+      "sha256": "e8a61afc533670b3e62121cf6ec181fe5f600fa63fe6a91155de87743ff0cf31"
+    },
+    {
+      "path": "tools/analyze_phase_b.py",
+      "size_bytes": 10619,
+      "sha256": "13db0bfeb1b6b7fdb7f7a76f41ef1ffb5c82aef65848b315d42941e6eaa38183"
+    },
+    {
+      "path": "configs/experiment_v1.yaml",
+      "size_bytes": 2619,
+      "sha256": "04bae5eab8f6311a5370b0947eb61a6a6e8eeb05d29d3d621483895c01a8ff35"
+    },
+    {
+      "path": "configs/training_environment_lock_v1.yaml",
+      "size_bytes": 2424,
+      "sha256": "04b6be44d089df090586f6c04fd15736c1070b7bf8ca3648d3faf5287003ff07"
+    },
+    {
+      "path": "scripts/run_arpl.ps1",
+      "size_bytes": 2109,
+      "sha256": "af4861a8e65c88c72d3b592fc9abcb2e4378a5b889e318966b8af16cf5e8e599"
+    },
+    {
+      "path": "scripts/run_arpl_parallel.ps1",
+      "size_bytes": 6649,
+      "sha256": "61e6d1e5afb2c154660496ab8272f4797aea816ee8425eae8649378f772a8628"
+    },
+    {
+      "path": "scripts/invoke_training_child.ps1",
+      "size_bytes": 2213,
+      "sha256": "02e0b2237c6388d73759dc484a15c4a90c855be211fcfdc693a007130265817c"
+    }
+  ],
+  "results": [
+    {
+      "path": "artifacts/results/run_validation_v1.json",
+      "size_bytes": 11139,
+      "sha256": "6f58c2f5695b19c83811bf075f8d0d1854dba0124923f11b5d3f43695b2eddce"
+    },
+    {
+      "path": "artifacts/results/collection_manifest_v1.json",
+      "size_bytes": 6344,
+      "sha256": "44ea36372184926ae284041da0a72b3bd4fa23ecc4b623f31be769c3d1a8f5be"
+    },
+    {
+      "path": "artifacts/results/external_results_long_v1.csv",
+      "size_bytes": 694093,
+      "sha256": "22c763642bbf98b08c2d3aa695fd1190fa403106f3566d48280666df17a29f3b"
+    },
+    {
+      "path": "artifacts/results/external_results_summary_v1.csv",
+      "size_bytes": 273753,
+      "sha256": "b78ae02e14a32fae9a3ee8401095f15ed68381e5c90c54bc5da07ac6bc31aadf"
+    },
+    {
+      "path": "artifacts/results/phase_b_analysis_v1.json",
+      "size_bytes": 544,
+      "sha256": "ed4a85878f497e5dfb4e1fcc49576ca9ea8e52d8c117eb5a1f6d31dcabafb077"
+    },
+    {
+      "path": "artifacts/results/phase_b_method_summary_v1.csv",
+      "size_bytes": 14361,
+      "sha256": "50b702aa822b1b312dbe27befed61066841d58bf18c68c987465a6c9188bcf89"
+    },
+    {
+      "path": "artifacts/results/phase_b_case_summary_v1.csv",
+      "size_bytes": 77366,
+      "sha256": "893deeb7f55bbe3812c4cd3fb6f1965f3697ff5014c8ee8a6f7c1c56ca28c246"
+    },
+    {
+      "path": "artifacts/results/phase_b_mvapl_paired_deltas_v1.csv",
+      "size_bytes": 12824,
+      "sha256": "45ecc4b5ff228371d04548dc33d7bd108b2967fcc326107bf6879593c3b744a6"
+    },
+    {
+      "path": "artifacts/results/phase_b_cost_summary_v1.csv",
+      "size_bytes": 2208,
+      "sha256": "773d196737c32d7aee8bc7a2b63d9de8ec3a5d85771c02c6c873dd92f060f841"
+    }
+  ],
+  "runs": [
+    {
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 42,
+      "run_dir": "artifacts/runs/drone/arpl/seed_42",
+      "files": [
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/run_manifest.json",
+          "size_bytes": 1253,
+          "sha256": "da6d9aa38d8acf223149417ab66371b2de139b9f19009c7917283cc30c743c41"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/train_metrics.csv",
+          "size_bytes": 25160,
+          "sha256": "d75915722e89e323487919fa71c9e6cf8249daa6630cf3929821f431aa0e7805"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/final_model.pt",
+          "size_bytes": 4456450,
+          "sha256": "c9c667523d57fd2b89b122f3a60687c7637f47cadca87c4b742f3acaac4bb205"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/embeddings.h5",
+          "size_bytes": 5241213,
+          "sha256": "2f1bf72ea96b8e99a3f1e533507ac5936caf25584780f83ef49d1ecc04cd280a"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/scores_by_domain.csv",
+          "size_bytes": 364858,
+          "sha256": "db966df1b41cb4d5316f216a7eda661f625d2ab54d76e491d9cc581189e46612"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/metrics_by_domain.json",
+          "size_bytes": 9743,
+          "sha256": "af97f484b8a30d90c050ba3d508635aabb3e3ab5030c3985607ba32c434cf46d"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/evaluation_manifest.json",
+          "size_bytes": 327,
+          "sha256": "36e1c92cf5ab8992bbfa604e591a36abed575d295818925309404b7ba4b74946"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_42/cost.json",
+          "size_bytes": 657,
+          "sha256": "af247f31ddaca5eb50ab3cfc427628f43a7f1b0eea25391d76153b9435a8d12c"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 2024,
+      "run_dir": "artifacts/runs/drone/arpl/seed_2024",
+      "files": [
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/run_manifest.json",
+          "size_bytes": 1263,
+          "sha256": "870e4501978f8600fcbaf4c15a55859a687f775dbce5242b6ddf13ebd484b4e0"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/train_metrics.csv",
+          "size_bytes": 25127,
+          "sha256": "b5ea4b5763fca0895ff8ee5946e68518b0e75340613ce8b8f2d2d58f49ee51cd"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/final_model.pt",
+          "size_bytes": 4456450,
+          "sha256": "eac13ebd926379c0cbdf6235d58f38ac226ef74b5ca4afcf309aaf0fd25d4546"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/embeddings.h5",
+          "size_bytes": 5241168,
+          "sha256": "e8ace745e3d3bd3a9e7ba8bcf16dea265d2296ba46fbba76034ff8480c973107"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/scores_by_domain.csv",
+          "size_bytes": 364864,
+          "sha256": "898b558d76edacfde9fc8966de735135b98c6949b17ba83be2584f506c921d56"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/metrics_by_domain.json",
+          "size_bytes": 9785,
+          "sha256": "90f259309ef181dee42f4f58bb4478ab59bc22b939a7f16928507dab28b3398d"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/evaluation_manifest.json",
+          "size_bytes": 331,
+          "sha256": "7ebe5fd522eb8620264536423e16d8134863725579427a948928ec470f399edc"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_2024/cost.json",
+          "size_bytes": 663,
+          "sha256": "99b25b5181bffbc556d41ca5c03788597e5168ed6abf7edb02db3b02f8f48209"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 3407,
+      "run_dir": "artifacts/runs/drone/arpl/seed_3407",
+      "files": [
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/run_manifest.json",
+          "size_bytes": 1263,
+          "sha256": "9fa1fdc881669128c06a0bc0f4f061b74796542926d5d306ce2c0b024097f77f"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/train_metrics.csv",
+          "size_bytes": 25143,
+          "sha256": "8cd50e2db4cf3c8f1d58a3529772db5549785d6f941fe791078ae06c4ef60235"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/final_model.pt",
+          "size_bytes": 4456450,
+          "sha256": "2c0475366ed6b3a2afae6190a46f2c9fa89edcb172b47bbf5e47536fe82edb5d"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/embeddings.h5",
+          "size_bytes": 5241239,
+          "sha256": "e06369624a300a00722140e970cd9f257337b72cdb2e24c302117dd4245cffe8"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/scores_by_domain.csv",
+          "size_bytes": 364884,
+          "sha256": "dee22fcbada5dacd9da862a5ad956a66a1eebf051df09acfb7c6d552a802957d"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/metrics_by_domain.json",
+          "size_bytes": 9709,
+          "sha256": "6e5729b2851605fa234c8f1b5ce170d2f76c32d06e3ff42d695689efafccfdc9"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/evaluation_manifest.json",
+          "size_bytes": 331,
+          "sha256": "ddebb0b7a8cb77c3ec7a388b42dc0f6a35f5b4a48c9d808f4d013f581169bebb"
+        },
+        {
+          "path": "artifacts/runs/drone/arpl/seed_3407/cost.json",
+          "size_bytes": 663,
+          "sha256": "55b4d86f024c6ef4f78ec8e3fe4cecb168513527d75ae98c4badf6c786fd4edc"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 42,
+      "run_dir": "artifacts/runs/robyns/arpl/seed_42",
+      "files": [
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/run_manifest.json",
+          "size_bytes": 1299,
+          "sha256": "4f52d72897696a49f3a1aa08525c0790a66b77f3850a58fb8f14619ac48b9bf2"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/train_metrics.csv",
+          "size_bytes": 25179,
+          "sha256": "586951c667d1cbf9cd6ea911d2420bd4b222e80a65d0c656741d8a943be0afbb"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "8f1de007bac2a68b66ad1da938450fb05310b1118b15dbf8122992d99838d046"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/embeddings.h5",
+          "size_bytes": 17622256,
+          "sha256": "db2eb68236ecda3f0ded47895678d26e581bfb072058a7101d29dab6527d7508"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/scores_by_domain.csv",
+          "size_bytes": 1368066,
+          "sha256": "d81497d4d7bedf97efce6c02f89f9bceba1860a72995bc8362299ecb6ef6fce4"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/metrics_by_domain.json",
+          "size_bytes": 12835,
+          "sha256": "591777c6eb138784ad7c6553eca31e209dbdc2ce15ddab78ab92d490460f0925"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/evaluation_manifest.json",
+          "size_bytes": 329,
+          "sha256": "454960741a67358b7a2c465a355323552b875ff47503fec37b799a387ce978c7"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_42/cost.json",
+          "size_bytes": 664,
+          "sha256": "4c821e9d8b26b37b60a23cabcaa6772e1299940bd8317de254532fffcbfc92ba"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 2024,
+      "run_dir": "artifacts/runs/robyns/arpl/seed_2024",
+      "files": [
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/run_manifest.json",
+          "size_bytes": 1303,
+          "sha256": "039cf94d6764e6406b5b1d7f75b1cf26541f33070c538cef16145dfe8e928596"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/train_metrics.csv",
+          "size_bytes": 25177,
+          "sha256": "c8bdc8049e95a3a247daab304b71380c88936f85352a9bc74d175e55759d627e"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "315fce44865a75daf214064edfd637249ae3982531e24dfa0395feb73b1cceaf"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/embeddings.h5",
+          "size_bytes": 17622287,
+          "sha256": "6dfb607bbe56c18e2c43b3e04ad07b2c68801a03a8653b1df7ae2b7f6a92a521"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/scores_by_domain.csv",
+          "size_bytes": 1368151,
+          "sha256": "e00e1fe91ad1a22f967b831a4d43b45c6c926ab9855f33c771680af266436d99"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/metrics_by_domain.json",
+          "size_bytes": 12840,
+          "sha256": "89ebd2c1bbe884f3283f03033c8258ee4004258da3318904de5a5fe7d65b7114"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/evaluation_manifest.json",
+          "size_bytes": 333,
+          "sha256": "e2e3e6189907fb94be1e221dc7dd9f085e53f8d4013611eb2419eaf4cf62abb7"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_2024/cost.json",
+          "size_bytes": 664,
+          "sha256": "bded14a6e47cab2e1126f9d54df5244be04b4b9ce83c429f116244b0d5d9d086"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 3407,
+      "run_dir": "artifacts/runs/robyns/arpl/seed_3407",
+      "files": [
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/run_manifest.json",
+          "size_bytes": 1309,
+          "sha256": "97bd2dc9e08beac537ae927bd26ebd7f5bea4464bae7e06b3525cf64a4781c55"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/train_metrics.csv",
+          "size_bytes": 25180,
+          "sha256": "9809b3ec7f853982ced433a1ab15ccd9cf59a58979fc6f2006cf751da7b3a77b"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "16fdf6085e4d669e2124259508f62effbe66306be415ccd1182b92ba4e25a358"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/embeddings.h5",
+          "size_bytes": 17622261,
+          "sha256": "22ebda6d6281ad03457f42af09196f06a6e78fa24edab8139a64016e91279df8"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/scores_by_domain.csv",
+          "size_bytes": 1368050,
+          "sha256": "53dccfbf8cd6c537abb9408fda3783dbc64a8c087c3a0027e222b70747c82430"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/metrics_by_domain.json",
+          "size_bytes": 12801,
+          "sha256": "bc157d68ab301898f7bf322bb825980558b040db4e590e6263ec43a145b01866"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/evaluation_manifest.json",
+          "size_bytes": 333,
+          "sha256": "4f01a78f2c1604482f0c35188bc343573a6384cefa1ae01c903b4435b94201e0"
+        },
+        {
+          "path": "artifacts/runs/robyns/arpl/seed_3407/cost.json",
+          "size_bytes": 655,
+          "sha256": "f5b68a938c55ffc3cb60fecb245288d120567286900a3e5624e3a6f067074cdc"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 42,
+      "run_dir": "artifacts/runs/wisig/arpl/seed_42",
+      "files": [
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/run_manifest.json",
+          "size_bytes": 2429,
+          "sha256": "1f46d35ba38c27ade55756cc2ef475b2b0d921d7f584a92e42ff52d8da3d2603"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/train_metrics.csv",
+          "size_bytes": 24125,
+          "sha256": "75202649c50ffff37cddd012c6357bdafbea1938b07a98d01d9cc1b1c5d63c64"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/final_model.pt",
+          "size_bytes": 4637954,
+          "sha256": "54a8f250692c88694cc9ef2e31509704df279d4a9982d18594c371156471ec88"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/embeddings.h5",
+          "size_bytes": 40138492,
+          "sha256": "2e6349390233d6d43dcca1dee428e9cf7c9e783a0c031346358109d9e216286c"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/scores_by_domain.csv",
+          "size_bytes": 2859521,
+          "sha256": "dd352fe7e8c18ad972bc818aa8f9a1ac9d74cc911962eae31b6da4a8c0a62042"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/metrics_by_domain.json",
+          "size_bytes": 17946,
+          "sha256": "e483e284104b1f125f115d879fae1f222e2595d491590d4b9211bb256dcb447e"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/evaluation_manifest.json",
+          "size_bytes": 328,
+          "sha256": "a5b8ed98d42fe3c489216a7881207692e2c7d407d09ef853045b554b1abc034c"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_42/cost.json",
+          "size_bytes": 665,
+          "sha256": "bc430b3975b498e44466508ca91fa2b62d132ae06f4e46b5865634a839956156"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 2024,
+      "run_dir": "artifacts/runs/wisig/arpl/seed_2024",
+      "files": [
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/run_manifest.json",
+          "size_bytes": 2433,
+          "sha256": "a127df9093d4d1c4fbf5952612cd45c99ae00511e1b5a2a66d0c445f9b911eb7"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/train_metrics.csv",
+          "size_bytes": 24128,
+          "sha256": "88d414ea21e70e860bad4e7019c50a2a7cf735f1791819eae3a203aa35e379ec"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/final_model.pt",
+          "size_bytes": 4637954,
+          "sha256": "7997196dbf9e482f3c1e1044ad761387514914dd8a3f631bc07526145ff77e1b"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/embeddings.h5",
+          "size_bytes": 40138498,
+          "sha256": "1e468d160124c110b547e88b09aaa4f4bd1ace3f87005612ac207378222b95fd"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/scores_by_domain.csv",
+          "size_bytes": 2859656,
+          "sha256": "d84989435f64b8e85ccc76bacda5b5c11a250954f189e9496b4e5cd5effdcbb0"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/metrics_by_domain.json",
+          "size_bytes": 17994,
+          "sha256": "7759316ed100d3321f1b786210468088e5a51d30e56d619767ce3d4952088862"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/evaluation_manifest.json",
+          "size_bytes": 332,
+          "sha256": "5d3c3b6b90b7a144c7384c1abcebaab911b987536b1848c697a5d8ba19c0def9"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_2024/cost.json",
+          "size_bytes": 656,
+          "sha256": "cc891010a128e60cf4e4ee493bcacf4eaed8e7d4dc2be6051433323bc8b726c9"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 3407,
+      "run_dir": "artifacts/runs/wisig/arpl/seed_3407",
+      "files": [
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/resolved_config.yaml",
+          "size_bytes": 2744,
+          "sha256": "c6c8110f8264247963f4967aa04a8ccc6e7c399a1580964a15fb43afcce46a72"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/run_manifest.json",
+          "size_bytes": 2433,
+          "sha256": "fb807facdccbe66817e4bfa2dcc3f6ea1807b6e4c921440d084b49925af6ef28"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/environment.json",
+          "size_bytes": 367,
+          "sha256": "2beb13d7210f8d56d9ee6033ebfc58ec1e0d75347aae01fb77e65452e0d77258"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/train_metrics.csv",
+          "size_bytes": 24154,
+          "sha256": "8d96b172c419daa1663e16f26c41ee68b598c3a0d9f8ab29afaf50fe1a21c786"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/final_model.pt",
+          "size_bytes": 4637954,
+          "sha256": "21b296e1742de4881e539af4602813e2553086046a301e8bcaffe42c77649088"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/embeddings.h5",
+          "size_bytes": 40138515,
+          "sha256": "2a92c46fedde2ab7f7be21c5941d50dbd6b980476c822f94c9114efcd48527c2"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/scores_by_domain.csv",
+          "size_bytes": 2859624,
+          "sha256": "0685416e3c091d6d7a498d7752a24af0907f2c99e0d396af63200d85aecbaab8"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/metrics_by_domain.json",
+          "size_bytes": 18223,
+          "sha256": "b297261f8706afbd7d082e5692d91b777144bc172fe62cb9d81f34d71dcde7e1"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/evaluation_manifest.json",
+          "size_bytes": 332,
+          "sha256": "edf85e13df6c8fa29682631eb4281f1d909e25e0111b62a8b7cdaa12354bdc22"
+        },
+        {
+          "path": "artifacts/runs/wisig/arpl/seed_3407/cost.json",
+          "size_bytes": 664,
+          "sha256": "f3be2396d10669d18d28f3e49e664f1949eafda8acf6a46dafc1c64668ad50cf"
+        }
+      ]
+    }
+  ]
+}

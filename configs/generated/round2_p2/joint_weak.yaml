@@ -1,0 +1,183 @@
+experiment:
+  name: round2_p2_joint_weak_v1
+paths:
+  source_root: ../../../../LIvePool_LoRa_DataSet
+  output_dir: ../../../artifacts/round2_p2_runs
+runtime:
+  deterministic: false
+  num_workers: 0
+  cpu: false
+data:
+  normalize: instance_zscore
+  views:
+    residential: Dataset/Test/dataset_residential.h5
+    A: Dataset/Test/channel_problem/A.h5
+    B: Dataset/Test/channel_problem/B.h5
+    C: Dataset/Test/channel_problem/C.h5
+    D: Dataset/Test/channel_problem/D.h5
+    E: Dataset/Test/channel_problem/E.h5
+    F: Dataset/Test/channel_problem/F.h5
+  heldout_views:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  device_splits:
+    s0:
+      known:
+      - 31
+      - 32
+      - 33
+      - 34
+      - 35
+      - 36
+      unknown:
+      - 37
+      - 38
+      - 39
+      - 40
+    s1:
+      known:
+      - 31
+      - 33
+      - 35
+      - 37
+      - 39
+      - 40
+      unknown:
+      - 32
+      - 34
+      - 36
+      - 38
+    s2:
+      known:
+      - 32
+      - 34
+      - 36
+      - 37
+      - 38
+      - 40
+      unknown:
+      - 31
+      - 33
+      - 35
+      - 39
+  packet_plan:
+    train_count: 120
+    val_offset: 120
+    val_count: 40
+    proto_offset: 160
+    proto_count: 40
+    heldout_query_count: 200
+    unseen_enroll_count: 50
+seeds:
+- 42
+splits:
+- s0
+eval:
+  batch_size: 128
+  max_pairs: 5000
+defaults:
+  model:
+    embedding_dim: 512
+    head: linear
+    cosine_scale: 30.0
+    input_norm: instance_zscore
+    frontend:
+      enabled: false
+      in_ch: 2
+      base_dim: 64
+    backend:
+      arch: ref_resnet
+      base_dim: 64
+      mixstyle: false
+      mix_p_start: 0.0
+      mix_p_min: 0.0
+      mix_alpha: 0.4
+      dropout: 0.3
+  train:
+    epochs: 200
+    batch_size: 96
+    samples_per_epoch: 4032
+    lr: 0.0003
+    min_lr: 1.0e-06
+    weight_decay: 0.0001
+    warmup_epochs: 10
+    warmup_start_factor: 0.01
+    grad_clip: 5.0
+    patience: null
+    selection_metric: val_proto_accuracy
+    ema: false
+    ema_decay: 0.999
+    drop_last: true
+    balanced_batches: true
+    checkpoint_epochs:
+    - 60
+    - 100
+    - 150
+    - 200
+    diagnostic_samples: 1000
+  loss:
+    w_pair: 0.0
+    w_supcon: 0.1
+    w_proto_margin: 0.05
+    supcon_temperature: 0.07
+    proto_margin_m: 0.1
+methods:
+- name: A5_mv_aug_positive_weighted
+  method_type: aopl_full
+  loss:
+    w_supcon: 0.1
+    w_proto_margin: 0.05
+    supcon_temperature: 0.07
+    proto_margin_m: 0.1
+  pv_sipl:
+    enabled: true
+    ce_aug_weight: 0.5
+    consistency_weight: 0.05
+    temperature: 0.07
+    w_same_view: 1.0
+    w_cross_view: 1.5
+    w_aug: 1.5
+    w_cross_view_aug: 2.0
+    include_aug_in_supcon: true
+    apply_margin_to_aug: true
+    augmentation:
+      enabled: true
+      power_normalize_after_aug: true
+      phase_rotation:
+        enabled: true
+        p: 0.25
+        phase_range:
+        - -1.5707963
+        - 1.5707963
+      amplitude_scaling:
+        enabled: true
+        p: 0.25
+        scale_range:
+        - 0.925
+        - 1.1
+      cfo:
+        enabled: true
+        p: 0.25
+        cfo_range:
+        - -0.005
+        - 0.005
+      awgn:
+        enabled: true
+        p: 0.25
+        snr_db_range:
+        - 24.0
+        - 40.0
+      multipath:
+        enabled: false
+        p: 0.3
+        max_taps: 3
+        delay_max: 5
+        decay: 0.5
+      time_shift:
+        enabled: true
+        p: 0.15
+        max_shift: 2

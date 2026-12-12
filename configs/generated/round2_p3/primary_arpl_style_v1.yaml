@@ -1,0 +1,82 @@
+experiment:
+  name: round2_p3_arpl_style
+paths:
+  source_root: ../../../../LIvePool_LoRa_DataSet
+  output_dir: ../../../artifacts/round2_p3_arpl_style/runs
+runtime:
+  python_major_minor: "3.8"
+  torch_version: "2.1.0+cu118"
+  cuda_runtime: "11.8"
+  gpu_name_contains: "RTX 4090"
+  deterministic: false
+  num_workers: 0
+data:
+  normalize: instance_zscore
+  views:
+    residential: Dataset/Test/dataset_residential.h5
+    A: Dataset/Test/channel_problem/A.h5
+    B: Dataset/Test/channel_problem/B.h5
+    C: Dataset/Test/channel_problem/C.h5
+    D: Dataset/Test/channel_problem/D.h5
+    E: Dataset/Test/channel_problem/E.h5
+    F: Dataset/Test/channel_problem/F.h5
+  heldout_views: [A, B, C, D, E, F]
+  device_splits:
+    s0:
+      known: [31, 32, 33, 34, 35, 36]
+      unknown: [37, 38, 39, 40]
+    s1:
+      known: [31, 33, 35, 37, 39, 40]
+      unknown: [32, 34, 36, 38]
+    s2:
+      known: [32, 34, 36, 37, 38, 40]
+      unknown: [31, 33, 35, 39]
+  packet_plan:
+    train_count: 120
+    val_offset: 120
+    val_count: 40
+    proto_offset: 160
+    proto_count: 40
+    heldout_query_count: 200
+    unseen_enroll_count: 50
+model:
+  embedding_dim: 512
+  head: arpl_reciprocal_point
+  input_norm: instance_zscore
+  frontend:
+    enabled: false
+    in_ch: 2
+    base_dim: 64
+  backend:
+    arch: ref_resnet
+    base_dim: 64
+    mixstyle: false
+    mix_p_start: 0.0
+    mix_p_min: 0.0
+    mix_alpha: 0.4
+    dropout: 0.3
+train:
+  epochs: 200
+  batch_size: 96
+  samples_per_epoch: 4032
+  lr: 0.0003
+  min_lr: 0.000001
+  weight_decay: 0.0001
+  warmup_epochs: 10
+  warmup_start_factor: 0.01
+  grad_clip: 5.0
+  selection_metric: val_proto_accuracy
+  checkpoint_epochs: [60, 100, 150, 200]
+  sampler_mode: random_view
+arpl:
+  implementation_label: ARPL-style controlled baseline
+  reciprocal_points_per_class: 1
+  temperature: 1.0
+  radius_weight: 0.1
+  radius_init: 0.0
+  confusing_sample_generator: false
+eval:
+  batch_size: 128
+  validation_known_quantile: 0.05
+splits: [s0, s1, s2]
+seeds: [42, 2024, 3407]

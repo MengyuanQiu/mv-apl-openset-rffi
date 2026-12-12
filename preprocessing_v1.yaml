@@ -1,0 +1,85 @@
+protocol:
+  name: mvapl_external_open_set
+  version: mvapl-external-v1
+  frozen_before_training: true
+  seeds:
+  - 42
+  - 2024
+  - 3407
+  checkpoint_policy: final_epoch
+  early_stopping: false
+common:
+  representation: iq_channels_first
+  output_dtype: float32
+  normalization:
+    mode: instance_zscore_per_iq_channel
+    epsilon: 1.0e-06
+    uses_global_statistics: false
+  interpolation: false
+  zero_padding: false
+  evaluation_augmentation: false
+  split_before_windowing_or_sampling: true
+drone_rfb_dir:
+  root: ../twin_droneRF
+  source_scenes:
+  - IN_S0
+  - IN_S1
+  - IN_S2
+  target_scenes:
+  - OUT
+  raw_sample_rate_hz: 80000000
+  raw_file_length: 4000000
+  window_length: 8192
+  windows_per_file: 32
+  temporal_bins_per_file: 32
+  selection:
+    mode: one_window_per_temporal_bin
+    key: SHA256(mvapl-external-v1|semantic_file_name|bin_id)
+    overlap: false
+    energy_or_model_based_selection: false
+  aggregation:
+    primary_unit: mat_file
+    window_embeddings: mean_then_l2_normalize
+  guard_slices_between_source_roles: 1
+robyns_lora22:
+  root: ../lora-exported-datasets/lora1msps
+  source_collection: chirps.bson.gz
+  target_collection: chirps_test.bson.gz
+  source_date: '2017-01-27'
+  target_date: '2017-01-30'
+  input_fields:
+  - preamble
+  excluded_fields:
+  - header
+  - payload
+  - sync
+  - down
+  symbols_per_standard_frame: 8
+  symbol_length: 1024
+  raw_dtype: complex64
+  cyclic_shift_to_base: false
+  group_id: tag|capture_date|fn
+  aggregation:
+    primary_unit: frame
+    preamble_symbol_embeddings: mean_then_l2_normalize
+wisig_manytx:
+  source: ../WiSig RF Fingerprinting Dataset/ManyTx.pkl
+  equalized_index: 0
+  use_equalized_for_primary: false
+  packet_length: 256
+  raw_channels: 2
+  raw_dtype: float64
+  conversion: deterministic_float64_to_float32
+  group_id: tx|rx|capture_date|equalized_index|packet_index
+  source_date: '2021_03_01'
+  source_known_quota:
+    train: 80
+    val: 10
+    prototype: 10
+    query: 10
+  source_unknown_query_quota: 10
+  stress_query_quota_per_tx: 15
+  sampling:
+    receiver_balance: round_robin_over_available_receivers
+    within_receiver_order: sha256
+    replacement: false

@@ -1,0 +1,24 @@
+phase,dataset,domain,method,training_runs,seeds,required,notes
+A,DroneRFb-DIR,D0 indoor-block and D1 indoor-to-OUT,CE-Cosine,3,"42,2024,3407",yes,Core external validation; device/background unknown reported separately
+A,DroneRFb-DIR,D0 indoor-block and D1 indoor-to-OUT,CE-Mahalanobis,0,"reuse CE",yes,Post-hoc scoring; separate device/background unknown
+A,DroneRFb-DIR,D0 indoor-block and D1 indoor-to-OUT,AOPL,3,"42,2024,3407",yes,Core external validation
+A,DroneRFb-DIR,D0 indoor-block and D1 indoor-to-OUT,MV-APL,3,"42,2024,3407",yes,Core external validation
+A,Robyns LoRa-22,same-day and cross-day,CE-Cosine,3,"42,2024,3407",yes,Known 7-18; fine unknown 19-22
+A,Robyns LoRa-22,same-day and cross-day,CE-Mahalanobis,0,"reuse CE",yes,Shared shrinkage covariance
+A,Robyns LoRa-22,same-day and cross-day,AOPL,3,"42,2024,3407",yes,Independent LoRa validation
+A,Robyns LoRa-22,same-day and cross-day,MV-APL,3,"42,2024,3407",yes,Independent LoRa validation
+A,WiSig ManyTx,W0-W5,CE-Cosine,3,"42,2024,3407",yes,100 known / 50 unknown
+A,WiSig ManyTx,W0-W5,CE-Mahalanobis,0,"reuse CE",yes,Post-hoc scoring
+A,WiSig ManyTx,W0-W5,AOPL,3,"42,2024,3407",yes,Receiver/time robustness
+A,WiSig ManyTx,W0-W5,MV-APL,3,"42,2024,3407",yes,Receiver/time robustness
+B,Liverpool main,existing protocols,CE-Mahalanobis,0,"reuse CE",yes,Reviewer-requested low-cost scorer
+B,Liverpool main,existing protocols,ARPL,3,"42,2024,3407",yes,Reciprocal-point baseline
+B,Robyns LoRa-22,same-day and cross-day,ARPL,3,"42,2024,3407",yes,Strong independent-LoRa OSR comparison
+B,DroneRFb-DIR,D0 indoor-block and D1 indoor-to-OUT,ARPL,3,"42,2024,3407",conditional,Run after protocol audit and core matrix
+B,WiSig ManyTx,W0-W5,ARPL,3,"42,2024,3407",conditional,Run after protocol audit and core matrix
+B,Liverpool main,existing protocols,Prototype-EVT,0,"post-hoc",optional,Third baseline if time permits
+B,Robyns LoRa-22,same-day and cross-day,Prototype-EVT,0,"post-hoc",optional,Known-only tail fitting
+C,Liverpool main,representative primary/stress,trade-off analysis,0,"reuse embeddings",yes,Geometry and Pareto analysis
+C,Robyns LoRa-22,same-day and cross-day,trade-off analysis,0,"reuse embeddings",yes,Independent LoRa geometry check
+D,Liverpool main,representative split,sensitivity OFAT,TBD,"fixed seeds",yes,Temperature margin augmentations weights
+E,Liverpool main,representative split,computational cost,TBD,"fixed hardware",yes,Params FLOPs memory time batch expansion latency

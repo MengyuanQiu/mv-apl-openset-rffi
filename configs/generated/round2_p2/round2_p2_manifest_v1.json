@@ -1,0 +1,155 @@
+{
+  "schema_version": "round2-p2-matrix-v1",
+  "status": "FROZEN",
+  "created_at_utc": "2026-09-04T14:18:08.524122+00:00",
+  "formal_run_count": 90,
+  "variant_count": 15,
+  "heldout_views": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "split_id": "s0",
+  "seed": 42,
+  "method": "A5_mv_aug_positive_weighted",
+  "endpoints": [
+    "Known ACC",
+    "AUROC",
+    "FPR@95TPR",
+    "EER",
+    "OSCR"
+  ],
+  "enrollment_is_endpoint": false,
+  "matrix": {
+    "path": "configs/generated/round2_p2/round2_p2_matrix_v1.csv",
+    "sha256": "39dad6059443382916b34d649af1931f3e623eb6340809e099f3a94a681085fd"
+  },
+  "formal_configs": [
+    {
+      "path": "configs/generated/round2_p2/temperature_005.yaml",
+      "sha256": "724da41603b4f9c6bf6761ec7ce9790bcb4e9773a49d23cec2299da42a0c8c4b"
+    },
+    {
+      "path": "configs/generated/round2_p2/temperature_010.yaml",
+      "sha256": "62a58ba98e3e16ba3a01bfb0da38e4e5cb76b6339015d3a1a6cb87514ed57858"
+    },
+    {
+      "path": "configs/generated/round2_p2/prototype_margin_005.yaml",
+      "sha256": "a89fe07439cb4c8f595543c7490d38276b70edcceba8d421e7f016321feb68e9"
+    },
+    {
+      "path": "configs/generated/round2_p2/prototype_margin_020.yaml",
+      "sha256": "d57031e65a6b4cdf1cb0bb0445abbbda210a044f4e2063159ffc0acdb42ae699"
+    },
+    {
+      "path": "configs/generated/round2_p2/joint_weak.yaml",
+      "sha256": "c95c43b313a9cd9766946d410f9aa454ca07f933d79a04c36c5da13748f51e00"
+    },
+    {
+      "path": "configs/generated/round2_p2/joint_strong.yaml",
+      "sha256": "f0fc79e2f746f343626ae0e0925a38a391de4b72a1e0e2fd163f6fc1958fa072"
+    },
+    {
+      "path": "configs/generated/round2_p2/leaveout_phase.yaml",
+      "sha256": "22caf3edd1b32542df276c39b5ba9372058454d720f3e9309aea23888f201ec5"
+    },
+    {
+      "path": "configs/generated/round2_p2/leaveout_amplitude.yaml",
+      "sha256": "4785a609707a498310283d885dd2d60b0d70138d536e17f3dd0e4cac6f2680ca"
+    },
+    {
+      "path": "configs/generated/round2_p2/leaveout_cfo.yaml",
+      "sha256": "9835b4f732f5545cdad572989917186d3e5523f6968885800268cd842f07a85f"
+    },
+    {
+      "path": "configs/generated/round2_p2/leaveout_awgn.yaml",
+      "sha256": "717b4d65c5cc2fac7de0dd32437a6039e10dae5b19c4fd99823034ff8c4c0a8b"
+    },
+    {
+      "path": "configs/generated/round2_p2/leaveout_shift.yaml",
+      "sha256": "c767b49a0b1c89b48943388579e2bd95ecd3c3e4d25f283737c7e5d3ccaf17d0"
+    },
+    {
+      "path": "configs/generated/round2_p2/probability_low.yaml",
+      "sha256": "d4fc912a1bac85ccb2f177806b171862496241c9b896d655964994be7e2fe88a"
+    },
+    {
+      "path": "configs/generated/round2_p2/probability_high.yaml",
+      "sha256": "b0020423ac1ad8b924f91539a863aae6d3605ab3e25f9e9df4416ae6fae7181a"
+    },
+    {
+      "path": "configs/generated/round2_p2/magnitude_low.yaml",
+      "sha256": "b32a2fe41a65a20e33b24f5929c94321d46acff5468d2b669b0a81dc3032fd85"
+    },
+    {
+      "path": "configs/generated/round2_p2/magnitude_high.yaml",
+      "sha256": "dbc4c922f709b226141b87af88dc4cb1a7c6f970d9664444d28589afc1742f1e"
+    }
+  ],
+  "smoke_configs": [
+    {
+      "device": "cpu",
+      "path": "configs/generated/round2_p2/smoke_round2_p2_cpu.yaml",
+      "sha256": "e8f1f81d0ade841d2c29e689be016591d62c1e1eece43de6e8f1602a925ef52d"
+    },
+    {
+      "device": "gpu",
+      "path": "configs/generated/round2_p2/smoke_round2_p2_gpu.yaml",
+      "sha256": "794f6eb52c50ce1864c56e5a91c3ef62d57eb0de2e01a0ff72ce1f2d493987c0"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/experiments/iotj_pv_sipl_causal_ablation_full.yaml",
+      "sha256": "741d02e49311cbeba925c55be7ca63291f31ed505779fe5afeb24aad3e71e3b0"
+    },
+    {
+      "path": "tools/build_round2_p2_matrix.py",
+      "sha256": "c4add22ba489fedec8826717d714bec720eb90218e943732c0747bc133bcc2d2"
+    },
+    {
+      "path": "tools/compute_primary_oscr.py",
+      "sha256": "f97067a57783032920ec4d0e7d6d00c181abc9eec63d20820c242a1171131806"
+    },
+    {
+      "path": "tools/collect_round2_p2.py",
+      "sha256": "15cfde20f2f13d407a3e218166bedc54d0fa2cdde5f99742362b00e0d3925546"
+    },
+    {
+      "path": "scripts/invoke_round2_p2_child.ps1",
+      "sha256": "00d1ea413b246945be347a31bf5e5d4c14c57c219bef5b0b9e8e3b030aec829e"
+    },
+    {
+      "path": "scripts/run_round2_p2.ps1",
+      "sha256": "c88c6fd0695afaa6bcba17aa90212e9d014e2259b0c825106444e2b563f302ef"
+    },
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/src/baseline_common.py",
+      "sha256": "7df17680125c324b24bdbf83fb0391157382507c3f663a641b79529854c1e404"
+    },
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/src/lora_multiview_data.py",
+      "sha256": "4d79cc71812019f11b14f2ffd65d4d9c800f4a33fcfb6102c8365a218709b4de"
+    },
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/src/lora_multiview_eval.py",
+      "sha256": "64458fa0935d2f52a63ee6800ae4aa96e537d599b83e74d5faad41033b73515c"
+    },
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/src/lora_multiview_train.py",
+      "sha256": "ffa09a6512c07bdc8a05f234eadc926a93edec0caa1bf1f820bbb7ed3c9fe425"
+    },
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/src/lora_legacy_models.py",
+      "sha256": "680ac9f56d7ba58211b59585ddeb338f635750ccc9af1d3a7e5dcc6e362ead50"
+    },
+    {
+      "path": "../DZZ/dataset/radar_rffi_sim/src/rf_augment.py",
+      "sha256": "ee41bc64fef2833149a62ffcd111433d81fadebaaf428e155ffd5677d1f8fe8c"
+    }
+  ],
+  "interpretation": "Local six-view sensitivity around the frozen A5 configuration; not population-level hyperparameter uncertainty."
+}

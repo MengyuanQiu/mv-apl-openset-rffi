@@ -1,0 +1,1072 @@
+{
+  "schema_version": "round2-p3-freeze-v1",
+  "created_at_utc": "2026-09-06T13:18:41.096916+00:00",
+  "status": "FROZEN",
+  "design": "2 encoders x 2 scorers x 54 matched checkpoints; Main plus 5 Stress views",
+  "encoder_roots": {
+    "CE": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE",
+    "MVAPL": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted"
+  },
+  "checkpoint_counts": {
+    "CE": 54,
+    "MVAPL": 54
+  },
+  "matched_checkpoint_keys": [
+    "s0|2024|A",
+    "s0|2024|B",
+    "s0|2024|C",
+    "s0|2024|D",
+    "s0|2024|E",
+    "s0|2024|F",
+    "s0|3407|A",
+    "s0|3407|B",
+    "s0|3407|C",
+    "s0|3407|D",
+    "s0|3407|E",
+    "s0|3407|F",
+    "s0|42|A",
+    "s0|42|B",
+    "s0|42|C",
+    "s0|42|D",
+    "s0|42|E",
+    "s0|42|F",
+    "s1|2024|A",
+    "s1|2024|B",
+    "s1|2024|C",
+    "s1|2024|D",
+    "s1|2024|E",
+    "s1|2024|F",
+    "s1|3407|A",
+    "s1|3407|B",
+    "s1|3407|C",
+    "s1|3407|D",
+    "s1|3407|E",
+    "s1|3407|F",
+    "s1|42|A",
+    "s1|42|B",
+    "s1|42|C",
+    "s1|42|D",
+    "s1|42|E",
+    "s1|42|F",
+    "s2|2024|A",
+    "s2|2024|B",
+    "s2|2024|C",
+    "s2|2024|D",
+    "s2|2024|E",
+    "s2|2024|F",
+    "s2|3407|A",
+    "s2|3407|B",
+    "s2|3407|C",
+    "s2|3407|D",
+    "s2|3407|E",
+    "s2|3407|F",
+    "s2|42|A",
+    "s2|42|B",
+    "s2|42|C",
+    "s2|42|D",
+    "s2|42|E",
+    "s2|42|F"
+  ],
+  "checkpoints": [
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_A/seed_042/final_model.pt",
+      "sha256": "57f888e327c42ca92eec649fe9c0e8f0e9ae38b9301bdfd2a04e6ced823e4f2e",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_A/seed_2024/final_model.pt",
+      "sha256": "2c2c2d27c04c31c81528f0613c7d158db06233c4dce80b0d93c3015e74154487",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_A/seed_3407/final_model.pt",
+      "sha256": "cf1611a249e308d96d540099c3f645f5f668223e366789e0d351dce5a62abfca",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_B/seed_042/final_model.pt",
+      "sha256": "8b6e3e73b3d0627ba2bce4f2125d37afc8f18d9f989a188b9681267736109086",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_B/seed_2024/final_model.pt",
+      "sha256": "6f9c25479649ef6e1197545e950c48ab0792a1687b576c14eb631460f8776e29",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_B/seed_3407/final_model.pt",
+      "sha256": "c1bd1f8df0e9f72e56731296fb825bae79f84b574231d5b457d62bbfbe92bfcf",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_C/seed_042/final_model.pt",
+      "sha256": "d152b3dd9e89e0579a70cb44ad925e3467eaab96cc19dfd396b5c143794733a3",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_C/seed_2024/final_model.pt",
+      "sha256": "db1d41f29c75f18139ccb6343413efb02fde37815f7543389d43e99fea08a9f9",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_C/seed_3407/final_model.pt",
+      "sha256": "adac00b0ad59dfec68bcd33c07d03aa48106a7753c1a3e8eb095eecafb2c5e05",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_D/seed_042/final_model.pt",
+      "sha256": "572aa61ad326f2f2ad994d7351e0b739ade6d7ac5ba20dc63a64eb4c51697d28",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_D/seed_2024/final_model.pt",
+      "sha256": "051fd2b9f33dc6be039cd8bc793fd6d82b36a5f2626b4ad0b876623ab6a3f82f",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_D/seed_3407/final_model.pt",
+      "sha256": "85ff38aa3f3e8d3432c51159d208059dcd05b209754932f426fa7ca595d65d0e",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_E/seed_042/final_model.pt",
+      "sha256": "7a4b56a1f3a37b8cccaa719f0e6c5e0b538583141f50421d3f15c1b4756b4fd9",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_E/seed_2024/final_model.pt",
+      "sha256": "a15eced1bd0a5fdf964d8870463ce82a1482289a50f895e027abc54b8d3229ad",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_E/seed_3407/final_model.pt",
+      "sha256": "f020b4234fabbd7239a40fbb025c7852477debd154740ae470e9da480bee8ef2",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_F/seed_042/final_model.pt",
+      "sha256": "e8e69d5eb8618a3ea16d55698a90d69deb5b083a0fcd98a318e4510123ae1af7",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_F/seed_2024/final_model.pt",
+      "sha256": "61ef45536d3dc92660e2f0b5e80dd994227af6ac09684cc23dfa0864533e6728",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s0/heldout_F/seed_3407/final_model.pt",
+      "sha256": "610d339215f5086b3fe56fbd16ee26ebee3871b29817f36012bcadcde3900756",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_A/seed_042/final_model.pt",
+      "sha256": "c54eef6d710950f2a0533598d554b279002d3b4a70d48d3e39ea59493198bc8c",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_A/seed_2024/final_model.pt",
+      "sha256": "4fa13625f93850f41c5d83e5193b9087552fe36552bf24bfd32c56b1aa677ac0",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_A/seed_3407/final_model.pt",
+      "sha256": "1d0deaf45548212fecd7ab13b08a7eab4bfcae5127d2414ffb8630d815b9e70b",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_B/seed_042/final_model.pt",
+      "sha256": "417a021b186109cd1a413a71f1e5607fefb36543dbcfd0ab25bd54eb9b99b0c6",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_B/seed_2024/final_model.pt",
+      "sha256": "64749451f7ea57bca61eabc72b639e694124d553fdba050fbcc68e8e862fdf3d",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_B/seed_3407/final_model.pt",
+      "sha256": "b87ff831186fb7621f473d1bbfbc10897d30a56527cd82661217674d70427a1b",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_C/seed_042/final_model.pt",
+      "sha256": "97f19b963aa6db6d0b6f0acf788f3ce90d1bb08718e84c7beba0597d0ced0a5f",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_C/seed_2024/final_model.pt",
+      "sha256": "c4a8529c97b61ceaa6dcdaac3b91af1a3c3922364dfe0098ab9d745c649835d2",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_C/seed_3407/final_model.pt",
+      "sha256": "58c8ce97519086f33da56664fac9a47d71aa8e90d3bd5ad692268a661fffc5f0",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_D/seed_042/final_model.pt",
+      "sha256": "f88ca331cc336a57c7d2860d9e612ce13e16907771faf079794ea5f79b00251c",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_D/seed_2024/final_model.pt",
+      "sha256": "80762899e411fbb834edfb69ee03570476e767731dd0f1f2af81fab3ba615fda",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_D/seed_3407/final_model.pt",
+      "sha256": "730bf149e1a0006255c1e0646a13187fb7188518175f998c545ac925428e9f7c",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_E/seed_042/final_model.pt",
+      "sha256": "3baba612fdb2c0dd7feabca31be0e70fdad06c4748ceab5821affb2220ccc39d",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_E/seed_2024/final_model.pt",
+      "sha256": "7597f4ee901c34c82423a7e231de9cb7987c2e44d3e33fccf816b9a8f9af2438",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_E/seed_3407/final_model.pt",
+      "sha256": "250159bfb7e095951d8986eeea6915869ae0e2ace71ddbe1f74f5c120985bebe",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_F/seed_042/final_model.pt",
+      "sha256": "3355f54c2f161a21b684ca4f4e2b32993aa70e25c91a63d59ca818886099cdc8",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_F/seed_2024/final_model.pt",
+      "sha256": "e9bfae80af0a8280bb3d80b37615154a32f5265e9547959d4839e9cb4d2bce68",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s1/heldout_F/seed_3407/final_model.pt",
+      "sha256": "d2dd00a369669723ef7f44a67024bc0cce10176e781daf5c15e240f46e03cb69",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_A/seed_042/final_model.pt",
+      "sha256": "420ef5fc19bf315b6969f58a237307f7d08053f2942853276df69f4bcc2f078d",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_A/seed_2024/final_model.pt",
+      "sha256": "14e5e1b0718125f0c989bda012d205a25b9774c12c80a13c0d09e756f1f923bf",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_A/seed_3407/final_model.pt",
+      "sha256": "3750c08a7ded6a91fd617af6cb5605d839059ac24cb3cdc481b8129fc3cdc844",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_B/seed_042/final_model.pt",
+      "sha256": "224fbb111077320bd7b1f1dde1535262c05b4282744f649c7bb2cb7b57ca6b9e",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_B/seed_2024/final_model.pt",
+      "sha256": "4b0ac4c5806af0474296302f05321ae1694573dd4340bfdaa07d6b9d534701e4",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_B/seed_3407/final_model.pt",
+      "sha256": "765ecc794b4b5eb95f33a8f10ad91d1c651abc63f91b67613488a11fa800dddc",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_C/seed_042/final_model.pt",
+      "sha256": "f5488fd41dfa4659c997c39b4561167a517c97c3882f1019382597cf26104e01",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_C/seed_2024/final_model.pt",
+      "sha256": "dd1db292e1e9da999c054a80a4e5fb35cd48c134982e5a686e61b704326f5184",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_C/seed_3407/final_model.pt",
+      "sha256": "4e52f9a8d6a8f9e27b99db0bab52101a79676a731da5f5be1cd4038c2e0a5216",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_D/seed_042/final_model.pt",
+      "sha256": "31cee7621ef97480c765acae09a40220c360832f70ce1701bd619994775bf73d",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_D/seed_2024/final_model.pt",
+      "sha256": "bf07bb8ffcedcb29dc853eac6dd4e7672bff19ef19da05bb58203bd8bed07b3e",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_D/seed_3407/final_model.pt",
+      "sha256": "4d48490bed1802452223505db2fed32397c4e0e57c17eda2bbf8a7c10ab015ed",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_E/seed_042/final_model.pt",
+      "sha256": "5778ed70e5d827ae3db038034dc85d239f174aafe4e6452330c786b7a5105d19",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_E/seed_2024/final_model.pt",
+      "sha256": "daa5f307a8469fa752299fa8a12e6a99f482796d1572184f9f8ba93eaba78f3e",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_E/seed_3407/final_model.pt",
+      "sha256": "6b41fd690dc5716d23b8b01b8194a186c1e72474d2a1741069be93df5ed526ab",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_F/seed_042/final_model.pt",
+      "sha256": "34147999ec646a32cecaaf147d461b4bbca9fd50c24a3a697ddc3fd2f84b6dda",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_F/seed_2024/final_model.pt",
+      "sha256": "a5d5f8ac5160c27f2732abef857ca6e3ab13e1cb7fe6f6b7bfa587895c320aff",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "CE",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_aopl_main/CE/split_s2/heldout_F/seed_3407/final_model.pt",
+      "sha256": "39a44ad83e77aad92eb4f28ac2b652bc9d9e0cc34f99ab15ba3191e426450758",
+      "size_bytes": 4445098
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_A/seed_042/final_model.pt",
+      "sha256": "733013733cfac6fe30a1bb04a9c6c7c6b4eb5f0a53d4b753df3859ec19f37425",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_A/seed_2024/final_model.pt",
+      "sha256": "0408fc74044a501affc0483bdc20665293c45f843dcb7b13cfa66ab7dad859d4",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_A/seed_3407/final_model.pt",
+      "sha256": "703693f7626a949f2d4d72aa40e5b977dd531cfcee407003434b6ed7a4983559",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_B/seed_042/final_model.pt",
+      "sha256": "4fc4067d34d980c835eab35c9764379559f282f606befdece351997fb131890c",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_B/seed_2024/final_model.pt",
+      "sha256": "481e7f9f1bdd702778373f663fe125959ec09f6e9cba181e0bf2c3cc7f63c315",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_B/seed_3407/final_model.pt",
+      "sha256": "8f3d8f64f2a192963048a3fe14e425b8ff1ccd1421d1dd21e470409b99313bab",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_C/seed_042/final_model.pt",
+      "sha256": "0188039c99eacc99e4b80892244dfc51316b28cae5fd13c285ee7e99be9dbe95",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_C/seed_2024/final_model.pt",
+      "sha256": "a4185cae2c1455ea57149c2e00384490e867025131a5ed27e3a9c7670b389a84",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_C/seed_3407/final_model.pt",
+      "sha256": "af0c68b99ca7976921a69907048b1122b45a1d6e45b11f383f0d9ed901dd3fdb",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_D/seed_042/final_model.pt",
+      "sha256": "2dc4ca26e7579582a63d31ee83abc03d6371b288e715f91918e80728c908ae87",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_D/seed_2024/final_model.pt",
+      "sha256": "957bc18369c28245ec927d0a9212ea4a4243aef172660be2c4017a17097295cd",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_D/seed_3407/final_model.pt",
+      "sha256": "e5ece6f3f42f59a4779f1c0d7e9e07cbff33341d3b05b8ffed5d6dd0e4660d4a",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_E/seed_042/final_model.pt",
+      "sha256": "2af0e73a2a7430099e4263b3d66a3d02499c3b8f3ee1a106016ae7433698ab32",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_E/seed_2024/final_model.pt",
+      "sha256": "442ac64e21a6e5476068dc5912de2d2b6d7c878904efd7531d3b3e1badb5c011",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_E/seed_3407/final_model.pt",
+      "sha256": "95027626ac640b07e5294b743c1e44db05a0bc1c8f31f4322edf90240523ebd5",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 42,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_F/seed_042/final_model.pt",
+      "sha256": "804934acdcd27f3f657fb5d9dd9463aa03202b9412da5e9f8c60af934867f272",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 2024,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_F/seed_2024/final_model.pt",
+      "sha256": "4417f8be462876d8bc740f0865a4dae4bc74728ac393a5c05492ec85fcaccd65",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s0",
+      "seed": 3407,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s0/heldout_F/seed_3407/final_model.pt",
+      "sha256": "dc09cdb3fe7e541ee761ee1697a0620da929d0b8c1337f3248378c408037bc2d",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_A/seed_042/final_model.pt",
+      "sha256": "5d82d1c3544554410d7c9905399810489f8c9e0c2f462c4f577e14554ccf3622",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_A/seed_2024/final_model.pt",
+      "sha256": "abefd0149fe2ce2799bc6aa66867a6c4dcca8e3b20cf62903e7356888a8d2b21",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_A/seed_3407/final_model.pt",
+      "sha256": "5e87d35696f2b301e3da5327518e1babd9b31c248ef0394a45738c58665734a4",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_B/seed_042/final_model.pt",
+      "sha256": "dde812e9b215051d01ae774dcccb3a97de7dc792d0a3f074e031826f9e6eb04c",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_B/seed_2024/final_model.pt",
+      "sha256": "4ab5f7148fd917840b5e4335e10cc0112e9a0beb959a01a151d2eebe8d071a17",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_B/seed_3407/final_model.pt",
+      "sha256": "381c4d6af9a153e838f3bb6c0810a6809814a2eb88c64226d2158298410265b6",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_C/seed_042/final_model.pt",
+      "sha256": "56d076b54025ee7eba3508382fac761b63e42ae2f5bffadac990c1afd65ea26f",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_C/seed_2024/final_model.pt",
+      "sha256": "d86df7149f338fa4490a60587a44ca9454da4c0c57968db9b1726d3fbcbdf21e",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_C/seed_3407/final_model.pt",
+      "sha256": "e5d316099610c09f583592ef49e6be44d986c9a5e3ad404ae4afbb52b3f32796",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_D/seed_042/final_model.pt",
+      "sha256": "7ddbf32cc257635212e9620609a9d82a256fce3fcaa460818afe35e2936513e1",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_D/seed_2024/final_model.pt",
+      "sha256": "116096a39c3e0d553b81234faf04619661573567f7050ad5d3b8374cdb6cadfb",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_D/seed_3407/final_model.pt",
+      "sha256": "f29a9665c36391d8729811a436198137dfb5dd51138c8a00fe63cd82afbdd4bb",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_E/seed_042/final_model.pt",
+      "sha256": "f8c58cade3c8b9c6eb125acb013d2804edf95a147395c5426ebdec8cd52db2f8",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_E/seed_2024/final_model.pt",
+      "sha256": "0abcdd0b97db5f39e905f776f1006a2f8fe9d493545d064ba444d059b8f920e7",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_E/seed_3407/final_model.pt",
+      "sha256": "a0705159e05b5688992238f5e8fbd1432bb00d74446ef322105d4e26c82711cd",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 42,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_F/seed_042/final_model.pt",
+      "sha256": "12a57265d9502b1da31464ff63cdf29298d7ae09a577ae88f52905acdd1fdd09",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 2024,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_F/seed_2024/final_model.pt",
+      "sha256": "69dbcfb07a0f3f909e35275c5e881bb56bf3fb6e4628cf82966f0d6ce68e92af",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s1",
+      "seed": 3407,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s1/heldout_F/seed_3407/final_model.pt",
+      "sha256": "c69ca315b6dda2b039749b532e5aad58755e85967acd8dbac8f880191a7aa521",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_A/seed_042/final_model.pt",
+      "sha256": "a0f105820807101674e5f7bfb4fb64c1c77b95fbb5a04d10edb770bbb47c059b",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_A/seed_2024/final_model.pt",
+      "sha256": "0c29aa8499293900b1302f792b9f93501a3910ae49a501dfd501c90d78f71fd9",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "A",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_A/seed_3407/final_model.pt",
+      "sha256": "0d7c50e8385217d1a62fe77f0722b5528da8cbef9caeddf00b42031c27cbf3ba",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_B/seed_042/final_model.pt",
+      "sha256": "0778144c6e4d9c0fc9bade81263e17952b54ea257727850c0e0570a0aa0d7327",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_B/seed_2024/final_model.pt",
+      "sha256": "6a221a10fe506909d7e30dfa49e587e806e4f98f82f5461344a5cadb3abbb31d",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "B",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_B/seed_3407/final_model.pt",
+      "sha256": "0b67ba91592473ffefadaadd75992136d936e096a4594e84bb4147ad9d77556a",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_C/seed_042/final_model.pt",
+      "sha256": "ed93626e76a83db480b42830f2b89410eaab65b91f05e0545efb03fd1c2dae37",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_C/seed_2024/final_model.pt",
+      "sha256": "8c1a42f4bf2505510839c71a0d3a588739cc46c57aab3bc15c19b9adbf63875c",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "C",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_C/seed_3407/final_model.pt",
+      "sha256": "6919d8c234e8f42daf6f6f4b40d331a657a768823087192af2ffcb294ec25e96",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_D/seed_042/final_model.pt",
+      "sha256": "0628669b94d094325def0aa4608079f20a70e47edd2335630718c8fb46bf183d",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_D/seed_2024/final_model.pt",
+      "sha256": "ae2579f10f3aa2f1340f29e21e7633c338aaffa7fc7a09bea51d2f925ecc96a5",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "D",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_D/seed_3407/final_model.pt",
+      "sha256": "3f02196c7752bd79b1eb98a24543066317aafabb9ffd3cfb2b072651bdf3881f",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_E/seed_042/final_model.pt",
+      "sha256": "069f0b9fd5ce90b3829d061595de248b5ea557eef92de1c8cb857424b536a464",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_E/seed_2024/final_model.pt",
+      "sha256": "ef2982eab84d22bf0fa553cfa7f28aa1f9c4e7a077227976c7b2424d9e697090",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "E",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_E/seed_3407/final_model.pt",
+      "sha256": "64512f9d714dbe2ff7256059fd3b2ec2d7ce45ded7f21d3723040d028ed0680a",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 42,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_F/seed_042/final_model.pt",
+      "sha256": "0e472df121e88be60affefb534e3a181ba40eea6728d1effa95e1b8b73c5677b",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 2024,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_F/seed_2024/final_model.pt",
+      "sha256": "6399e0a0ddd839e71ffdafd74c55dee4deb05f3860cb81fbcc2f2beffaa3fb5e",
+      "size_bytes": 4446314
+    },
+    {
+      "encoder": "MVAPL",
+      "split_id": "s2",
+      "seed": 3407,
+      "heldout_view": "F",
+      "path": "../DZZ/dataset/radar_rffi_sim/runs_lora_iotj/iotj_pv_sipl_causal_ablation_full/A5_mv_aug_positive_weighted/split_s2/heldout_F/seed_3407/final_model.pt",
+      "sha256": "b13df1dcc9a6c0fb5eb814342c21cc131bbb05fa028148ba79f85d63ddf75d45",
+      "size_bytes": 4446314
+    }
+  ],
+  "fit_contract": {
+    "prototype_fits_class_means_and_shared_covariance": true,
+    "known_validation_calibrates_fixed_threshold_only": true,
+    "target_or_unknown_used_for_fit": false,
+    "formal_A5_can_change": false
+  },
+  "inputs": [
+    {
+      "path": "tools/run_round2_p3_scorer_decomposition.py",
+      "sha256": "fecf8a9a55d9d43a185e32951171c5da54952ff4628f7c743a397c4efae5b409",
+      "size_bytes": 38265
+    },
+    {
+      "path": "configs/generated/round2_p3/primary_main_v1.yaml",
+      "sha256": "7a181fdba994a46a94c8231ecad7a53aabbd5cf64e3add9d93bd273e2e832737",
+      "size_bytes": 1000
+    },
+    {
+      "path": "configs/generated/round2_p3/primary_stress_v1.yaml",
+      "sha256": "20528e5fdd49c770f80f9c00acecb4f7e77b380b7cc1fe97f2175ba21b61c605",
+      "size_bytes": 1357
+    },
+    {
+      "path": "scripts/run_round2_p3_1.ps1",
+      "sha256": "d44da135e8c93a4998cebd5ad21ca77881d8f7cf6fe7d79c2fd702c59647f605",
+      "size_bytes": 1245
+    }
+  ]
+}

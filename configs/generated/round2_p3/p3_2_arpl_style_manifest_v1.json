@@ -1,0 +1,437 @@
+{
+  "schema_version": "round2-p3-arpl-style-v1",
+  "status": "FROZEN",
+  "created_at_utc": "2026-09-06T15:34:07.281932+00:00",
+  "implementation_label": "ARPL-style controlled baseline",
+  "formal_run_count": 54,
+  "matrix": {
+    "splits": [
+      "s0",
+      "s1",
+      "s2"
+    ],
+    "heldout_views": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seeds": [
+      42,
+      2024,
+      3407
+    ]
+  },
+  "formal_environment": {
+    "python_major_minor": "3.8",
+    "torch_version": "2.1.0+cu118",
+    "cuda_runtime": "11.8",
+    "gpu_name_contains": "RTX 4090",
+    "deterministic": false,
+    "num_workers": 0
+  },
+  "protocol_guards": {
+    "unknown_training_access": false,
+    "heldout_training_access": false,
+    "stress_training_access": false,
+    "confusing_sample_generator": false,
+    "checkpoint_for_comparison": "final_model.pt",
+    "paired_clusters": 54
+  },
+  "frozen_file_hashes": {
+    "configs/generated/round2_p3/primary_arpl_style_v1.yaml": "7e9c380fb938be5c0afbb1ef9661bfcdd93cac81d0fa83dda9f9611d63d5eae1",
+    "configs/generated/round2_p3/primary_stress_v1.yaml": "20528e5fdd49c770f80f9c00acecb4f7e77b380b7cc1fe97f2175ba21b61c605",
+    "tools/run_round2_p3_arpl_style.py": "d8795685a29441ee1c47599c0381f35f6a7c20c295a816153dad01009878b0d7",
+    "scripts/run_round2_p3_2.ps1": "7b4f9f4b11a34267a40ff60a157475704181bded0fb58e05b6784ab7307c8e05",
+    "scripts/invoke_round2_p3_2_child.ps1": "0d99457f43ba6a5fd07746d25d5ef7e0ab180faced50ed72f24b3af152f6d352",
+    "Article/revision_materials/round2_results/p3/p3_2_arpl_style_protocol_v1.md": "5e8df1263235dfcc0e15723efc831467f3a73d445744fb518e0f2634d7a8744b",
+    "../DZZ/dataset/radar_rffi_sim/src/baseline_common.py": "7df17680125c324b24bdbf83fb0391157382507c3f663a641b79529854c1e404",
+    "../DZZ/dataset/radar_rffi_sim/src/lora_legacy_models.py": "680ac9f56d7ba58211b59585ddeb338f635750ccc9af1d3a7e5dcc6e362ead50",
+    "../DZZ/dataset/radar_rffi_sim/src/lora_multiview_data.py": "4d79cc71812019f11b14f2ffd65d4d9c800f4a33fcfb6102c8365a218709b4de",
+    "../DZZ/dataset/radar_rffi_sim/src/lora_multiview_eval.py": "64458fa0935d2f52a63ee6800ae4aa96e537d599b83e74d5faad41033b73515c",
+    "rfexp/models.py": "827bf713407fce414f82f7b2f2a237572dc242010fbdfa152abd59202dfcc95f",
+    "Article/revision_materials/round2_results/p3/round2_p3_scorer_decomposition_detail_v1.csv": "0bbbb8918b37b87f62b090e41208747084178de3bd402f983dfe3aa3d9f0678b"
+  },
+  "expected_runs": [
+    {
+      "split_id": "s0",
+      "heldout_view": "A",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_A/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_A/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "A",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_A/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_A/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "A",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_A/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_A/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "B",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_B/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_B/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "B",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_B/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_B/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "B",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_B/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_B/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "C",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_C/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_C/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "C",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_C/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_C/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "C",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_C/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_C/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "D",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_D/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_D/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "D",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_D/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_D/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "D",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_D/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_D/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "E",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_E/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_E/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "E",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_E/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_E/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "E",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_E/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_E/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "F",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_F/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_F/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "F",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_F/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_F/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s0",
+      "heldout_view": "F",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_F/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s0/heldout_F/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "A",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_A/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_A/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "A",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_A/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_A/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "A",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_A/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_A/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "B",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_B/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_B/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "B",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_B/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_B/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "B",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_B/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_B/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "C",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_C/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_C/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "C",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_C/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_C/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "C",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_C/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_C/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "D",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_D/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_D/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "D",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_D/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_D/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "D",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_D/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_D/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "E",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_E/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_E/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "E",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_E/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_E/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "E",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_E/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_E/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "F",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_F/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_F/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "F",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_F/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_F/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s1",
+      "heldout_view": "F",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_F/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s1/heldout_F/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "A",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_A/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_A/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "A",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_A/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_A/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "A",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_A/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_A/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "B",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_B/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_B/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "B",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_B/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_B/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "B",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_B/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_B/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "C",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_C/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_C/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "C",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_C/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_C/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "C",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_C/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_C/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "D",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_D/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_D/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "D",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_D/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_D/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "D",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_D/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_D/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "E",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_E/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_E/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "E",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_E/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_E/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "E",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_E/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_E/seed_3407/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "F",
+      "seed": 42,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_F/seed_042/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_F/seed_042/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "F",
+      "seed": 2024,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_F/seed_2024/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_F/seed_2024/p3_2_eval.json"
+    },
+    {
+      "split_id": "s2",
+      "heldout_view": "F",
+      "seed": 3407,
+      "checkpoint": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_F/seed_3407/final_model.pt",
+      "evaluation": "artifacts/round2_p3_arpl_style/runs/split_s2/heldout_F/seed_3407/p3_2_eval.json"
+    }
+  ]
+}

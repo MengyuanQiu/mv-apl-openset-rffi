@@ -1,0 +1,74 @@
+{
+  "methods_evaluated_counts": {
+    "A1": 54,
+    "A2": 54,
+    "A4": 54,
+    "A4C": 54,
+    "A5": 54
+  },
+  "main_parity": {
+    "A1": {
+      "matched_units": 54,
+      "t02_auroc_mean": 0.8618109953703702,
+      "csv_auroc_mean": 0.861801167052469,
+      "max_abs_auroc_diff": 0.0007270833333334892,
+      "max_abs_proto_acc_diff": 0.0033333333333334103,
+      "t02_oscr_mean": 0.8405605516975309
+    },
+    "A2": {
+      "matched_units": 54,
+      "t02_auroc_mean": 0.9054881172839506,
+      "csv_auroc_mean": 0.9055034432870371,
+      "max_abs_auroc_diff": 0.00042864583333346307,
+      "max_abs_proto_acc_diff": 0.0008333333333333526,
+      "t02_oscr_mean": 0.875925
+    },
+    "A5": {
+      "matched_units": 54,
+      "t02_auroc_mean": 0.923286969521605,
+      "csv_auroc_mean": 0.9232980806327161,
+      "max_abs_auroc_diff": 0.0004041666666665389,
+      "max_abs_proto_acc_diff": 0.0008333333333334636,
+      "t02_oscr_mean": 0.891766367669753
+    },
+    "A4": {
+      "matched_units": 54,
+      "t02_auroc_mean": 0.9196683352623455,
+      "csv_auroc_mean": 0.9196653067129631,
+      "max_abs_auroc_diff": 0.00028177083333313924,
+      "max_abs_proto_acc_diff": 0.0008333333333333526,
+      "t02_oscr_mean": 0.8897825424382718
+    }
+  },
+  "stress_parity": {
+    "A1": {
+      "matched_units": 270,
+      "t02_auroc_mean": 0.6957026890432099,
+      "csv_auroc_mean": 0.6957026331018519,
+      "max_abs_auroc_diff": 3.645833333232318e-06,
+      "t02_oscr_mean": 0.6299650617283951
+    },
+    "A2": {
+      "matched_units": 270,
+      "t02_auroc_mean": 0.783128119212963,
+      "csv_auroc_mean": 0.7831281462191357,
+      "max_abs_auroc_diff": 2.6041666666420937e-06,
+      "t02_oscr_mean": 0.7367989486882717
+    },
+    "A5": {
+      "matched_units": 270,
+      "t02_auroc_mean": 0.8120684741512346,
+      "csv_auroc_mean": 0.8120684664351854,
+      "max_abs_auroc_diff": 3.1249999998816946e-06,
+      "t02_oscr_mean": 0.7631313078703703
+    },
+    "A4": {
+      "matched_units": 270,
+      "t02_auroc_mean": 0.8059268094135803,
+      "csv_auroc_mean": 0.8059268557098765,
+      "max_abs_auroc_diff": 2.083333333402493e-06,
+      "t02_oscr_mean": 0.7578769270833334
+    }
+  },
+  "a5_t02_vs_t01_npz_main_oscr_max_diff": 3.124999999992717e-06
+}

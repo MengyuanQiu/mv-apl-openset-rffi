@@ -1,0 +1,76 @@
+schema_version: rfexp-p4-mvapl-diagnosis-v1
+
+source:
+  experiment_config: configs/experiment_v1.yaml
+  run_root: artifacts/runs
+  method: mvapl
+  seeds: [42, 2024, 3407]
+
+posthoc:
+  fit_partitions: [prototype, val]
+  threshold_known_quantile: 0.05
+  variants:
+    - raw_cosine
+    - centered_cosine
+    - pc1_removed_cosine
+    - whitened_cosine
+    - diagonal_mahalanobis
+    - mahalanobis
+  whitening:
+    eigenvalue_floor_ratio: 0.0001
+
+diagnostic_rules:
+  robyns_cross_day:
+    case_prefix: R1_cross_day
+    minimum_closed_macro_gain: 0.05
+    maximum_auroc_loss: 0.02
+  wisig_stress:
+    case_prefixes: [W1_receiver, W5_joint]
+    minimum_closed_macro_gain: 0.10
+    maximum_auroc_loss: 0.02
+  drone_source_tail:
+    case_prefix: D0_indoor_block
+    minimum_fpr95_reduction: 0.10
+    maximum_d1_auroc_loss: 0.02
+  global_guardrail:
+    maximum_mean_closed_macro_loss: 0.01
+    maximum_mean_auroc_loss: 0.01
+
+causal_ablation:
+  development_seed: 42
+  confirmation_seeds: [2024, 3407]
+  development_dataset: robyns
+  variants:
+    original:
+      training.methods.mvapl: {}
+      augmentation: {}
+    no_weighted_contrastive:
+      training.methods.mvapl:
+        w_supcon: 0.0
+      augmentation: {}
+    no_prototype_margin:
+      training.methods.mvapl:
+        w_proto_margin: 0.0
+      augmentation: {}
+    no_consistency:
+      training.methods.mvapl:
+        consistency_weight: 0.0
+      augmentation: {}
+    no_augmented_ce:
+      training.methods.mvapl:
+        ce_aug_weight: 0.0
+      augmentation: {}
+    identity_augmentation:
+      training.methods.mvapl: {}
+      augmentation:
+        phase_probability: 0.0
+        amplitude_probability: 0.0
+        cfo_probability: 0.0
+        awgn_probability: 0.0
+        shift_probability: 0.0
+  interpretation:
+    development_runs_are_exploratory: true
+    replication_must_use_unseen_seeds: true
+    replication_seeds_are_not_independent_test_data: true
+    query_metrics_must_not_select_checkpoints: true
+    all_variants_must_be_reported: true

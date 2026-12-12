@@ -1,0 +1,45 @@
+schema_version: rfexp-analysis-phase-c-v1
+
+inputs:
+  runs_root: artifacts/runs
+  output_dir: artifacts/results
+  datasets: [drone, robyns, wisig]
+  methods: [ce, aopl, mvapl, arpl]
+  seeds: [42, 2024, 3407]
+  frozen_artifacts:
+    - scores_by_domain.csv
+    - embeddings.h5
+    - metrics_by_domain.json
+
+p1_paired_bootstrap:
+  primary: {method: mvapl, scorer: cosine}
+  baselines:
+    - {method: ce, scorer: cosine, name: ce_cosine}
+    - {method: ce, scorer: mahalanobis, name: ce_mahalanobis}
+    - {method: aopl, scorer: cosine, name: aopl_cosine}
+    - {method: arpl, scorer: arpl_native, name: arpl_native}
+    - {method: arpl, scorer: cosine, name: arpl_cosine}
+  metrics: [closed_macro_acc, auroc, fpr95, eer, oscr]
+  replicates: 10000
+  confidence_interval: percentile_95
+  resampling_unit: frozen_query_group
+  known_stratification: true_class_within_domain_case
+  unknown_stratification: physical_device_within_domain_case
+  paired_weights: true
+  seed_inference: fixed_three_seed_macro_no_p_value
+
+p2_threshold_sensitivity:
+  known_validation_quantiles: [0.01, 0.025, 0.05, 0.10]
+  threshold_source: known_validation_only
+  query_use: reporting_only
+  retraining: false
+  reinference: false
+  cache_score_absolute_tolerance: 0.001
+  exact_prediction_match: true
+  exact_metadata_match: true
+
+no_leakage:
+  - no query score is used to fit a prototype, covariance, or threshold
+  - bootstrap resamples group-level records, never windows from the same group
+  - method comparisons reuse identical bootstrap weights
+  - every predeclared dataset, seed, domain case, method, and scorer is retained

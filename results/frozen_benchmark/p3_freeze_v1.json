@@ -1,0 +1,494 @@
+{
+  "schema_version": "rfexp-p3-freeze-v1",
+  "status": "frozen",
+  "matrix": {
+    "datasets": [
+      "drone",
+      "robyns",
+      "wisig"
+    ],
+    "methods": [
+      "ce",
+      "aopl",
+      "mvapl",
+      "arpl"
+    ],
+    "seed": 42,
+    "optimizer_updates": 200
+  },
+  "code_and_protocol": [
+    {
+      "path": "configs/p3_cost_benchmark_v1.yaml",
+      "size_bytes": 1439,
+      "sha256": "59361fd367a556a02ba7b31d261c98d9ddea9fe5d3a3468299837ad36a828de7"
+    },
+    {
+      "path": "rfexp/cost_benchmark.py",
+      "size_bytes": 11838,
+      "sha256": "75483a81af1b06a21bcd0de46018479ff8099628cfd1129c861d41a7776d2814"
+    },
+    {
+      "path": "tools/collect_p3_cost.py",
+      "size_bytes": 10207,
+      "sha256": "ce33d88ad954d97ba029a4e1e29a04aa60e1bc7f7d9439314320ad945c2bc20c"
+    },
+    {
+      "path": "tools/analyze_p3_failure_modes.py",
+      "size_bytes": 17109,
+      "sha256": "5e87d4191f059a11433a12d9c198f45e3b1b68a5400d312f23d2f029c210e8b4"
+    },
+    {
+      "path": "tools/run_p3_target_enrollment_diagnostic.py",
+      "size_bytes": 9924,
+      "sha256": "60463d661ffbd8076949496765dbaf5e4e63b06daf03e24019e08a5feed34af6"
+    },
+    {
+      "path": "tools/report_p3_cost.py",
+      "size_bytes": 6448,
+      "sha256": "2551b2204ac6d3ff2cc85eebc64b3e8a991e4e25274b202935b0381e90ca9c25"
+    },
+    {
+      "path": "tools/report_p3_materials.py",
+      "size_bytes": 20171,
+      "sha256": "24f84ab73f257357505ba9236f61069111473dd5a968a31fb33f56963b26ee8d"
+    },
+    {
+      "path": "tools/freeze_p3.py",
+      "size_bytes": 4900,
+      "sha256": "b796deb5287263f1368ca257b9c3056f81edf2a4105543d95ef26f3e92c9ab56"
+    },
+    {
+      "path": "tests/test_p3.py",
+      "size_bytes": 2605,
+      "sha256": "57babca67402a3deeddb771620cc5abf159cff82f741a8c8c5dcff214f9161ae"
+    },
+    {
+      "path": "scripts/run_p3_cost.ps1",
+      "size_bytes": 2987,
+      "sha256": "ff43648dd33cda104f4ff0cea8f030e35ddacfc6e5baf10fe363817d7d6e78e1"
+    },
+    {
+      "path": "scripts/run_p3_diagnostics.ps1",
+      "size_bytes": 854,
+      "sha256": "ed1133402bb75bb47fbac764fec9324787f74b11414a58296bd77a3724bb24a9"
+    },
+    {
+      "path": "p3_unified_cost_report_v1.md",
+      "size_bytes": 4616,
+      "sha256": "68f6224b2570aaf5619289760d154dd2e6ae46cda7ce32cf21bbafc6bf32600e"
+    },
+    {
+      "path": "p3_materials_and_failure_analysis_v1.md",
+      "size_bytes": 3749,
+      "sha256": "f5970e3b5e29d0dda3e5d140ca76238168b6ed6f8cd11dd1d9ab38e3faffa975"
+    }
+  ],
+  "results": [
+    {
+      "path": "artifacts/results/p3_cost_collection_v1.json",
+      "size_bytes": 1007,
+      "sha256": "32f3c0236c03f720c01243db8d81ddc5103a1893bdfda92024de73a4ccfc1d95"
+    },
+    {
+      "path": "artifacts/results/p3_cost_analysis_v1.json",
+      "size_bytes": 610,
+      "sha256": "a3d5f0f1306b46b242eb4e8d5e2f725f3289ba61ee41064b1d4b0191510ff875"
+    },
+    {
+      "path": "artifacts/results/p3_training_cost_v1.csv",
+      "size_bytes": 2071,
+      "sha256": "6c42934fac1b613c9db28ceb45b9ca7986c37374362bf91c0673d8261b451c05"
+    },
+    {
+      "path": "artifacts/results/p3_encoder_cost_v1.csv",
+      "size_bytes": 1252,
+      "sha256": "9b7c2e3c330adbcc9f88db6dad42b1785c1fa22c167e9e589f11516b17e8407d"
+    },
+    {
+      "path": "artifacts/results/p3_scorer_cost_v1.csv",
+      "size_bytes": 2074,
+      "sha256": "9d17de053fffa2509fa49addea3cd59d789997d23c53d1a1dc3b7052b44302fa"
+    },
+    {
+      "path": "artifacts/results/p3_failure_mode_evidence_v1.json",
+      "size_bytes": 1319,
+      "sha256": "6e8788599a19f3b17901d8cf21c6d72377acf2416ceccacbb78cded15ec3ab96"
+    },
+    {
+      "path": "artifacts/results/p3_materials_analysis_v1.json",
+      "size_bytes": 4038,
+      "sha256": "0c41d5bb512e6ca70ee9a110184245647e6a80762371305de791b171e80b955a"
+    },
+    {
+      "path": "artifacts/results/p3_training_convergence_v1.csv",
+      "size_bytes": 5472,
+      "sha256": "4beca0c020f595abf1c887f83578ed6c4a5b7bdd15accf26b431d4e1c16d1c39"
+    },
+    {
+      "path": "artifacts/results/p3_training_convergence_summary_v1.csv",
+      "size_bytes": 1673,
+      "sha256": "c9b54f7cde7d7b0c84ee6d2f1076136604dac0ad5d4b673ebe3f9d9da75b25e8"
+    },
+    {
+      "path": "artifacts/results/p3_embedding_geometry_v1.csv",
+      "size_bytes": 33166,
+      "sha256": "d40cc206342c21002587b868b1116d18eb024277bfc60b188ba1310a0a856121"
+    },
+    {
+      "path": "artifacts/results/p3_embedding_geometry_summary_v1.csv",
+      "size_bytes": 14163,
+      "sha256": "5632292d324c2ee9c44854b562ea563b50475e823b5102b5f31f92603b23c737"
+    },
+    {
+      "path": "artifacts/results/p3_score_tail_diagnostics_v1.csv",
+      "size_bytes": 74240,
+      "sha256": "e5dd3444accad257ce7bfbc93702392383ef1d42f4f5bce90f6ac8f52fc8b97c"
+    },
+    {
+      "path": "artifacts/results/p3_score_tail_summary_v1.csv",
+      "size_bytes": 28399,
+      "sha256": "16b976bb1f1e3f5b2ee6cd3b3930f276b5352ba4df55b7a96f47b84769d35517"
+    },
+    {
+      "path": "artifacts/results/p3_target_enrollment_diagnostic_v1.json",
+      "size_bytes": 753,
+      "sha256": "0cd64b4ec05c67962ce801994f7531c2316f65a4facbe1a338cf84d3280625ee"
+    },
+    {
+      "path": "artifacts/results/p3_target_enrollment_diagnostic_v1.csv",
+      "size_bytes": 112087,
+      "sha256": "72591433e6c1cba344a9db9aedbcc87c5939366d78f30684cfa08d97d0a2e60d"
+    },
+    {
+      "path": "artifacts/results/p3_target_enrollment_diagnostic_summary_v1.csv",
+      "size_bytes": 68953,
+      "sha256": "4b88ce0f922594b6707c9413cf32f651008d852fa4dcf63fdf49d06695a1ee67"
+    }
+  ],
+  "probes": [
+    {
+      "dataset": "drone",
+      "method": "ce",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/ce/seed_42/run_manifest.json",
+          "size_bytes": 1270,
+          "sha256": "400cc9b0391b31c6d8be791cbe16510b972bd881135e7e825202eb1e0b08820b"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/ce/seed_42/cost.json",
+          "size_bytes": 778,
+          "sha256": "a471345adb4157bcc706340c1de1f2ea015a63dbcc1dfd2ae40c52b3ed3f0d01"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/ce/seed_42/final_model.pt",
+          "size_bytes": 4456322,
+          "sha256": "6883c3020076219fa4effeeb1ed8e7cf11c4bb2e5123b232898435a66d6b3e8d"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/drone_ce_seed_42.json",
+          "size_bytes": 2992,
+          "sha256": "e38ecfe514b2829e81cabe0c3e61b3b90c33e4d9584640f004d10a8b93f1a06c"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "method": "aopl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/aopl/seed_42/run_manifest.json",
+          "size_bytes": 1272,
+          "sha256": "593ec0366337ccb6109b84e7c74b6a9bc88ea073d385906fb896ab55261e7dff"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/aopl/seed_42/cost.json",
+          "size_bytes": 775,
+          "sha256": "8cf55ee2c49a2fe597dbdaac78c8b5e750f8f336dc629b16949a9c73aefd8730"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/aopl/seed_42/final_model.pt",
+          "size_bytes": 4456450,
+          "sha256": "ea30bf1a4d84a82d3bf0ab26ee52e40d323e31647a2b122ea41c30d9d872dd6e"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/drone_aopl_seed_42.json",
+          "size_bytes": 2346,
+          "sha256": "7834e8244e690c9d59606d008ce98c45d99cf3bb74adececbe7d5922e5131408"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "method": "mvapl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/mvapl/seed_42/run_manifest.json",
+          "size_bytes": 1282,
+          "sha256": "3565c0d5c35ebe72ae688cb372ab9dc0dcc4577b551654cac0dbffad2dc7c9b9"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/mvapl/seed_42/cost.json",
+          "size_bytes": 793,
+          "sha256": "c0f99d519cff0eff5c15ae48848a74255db48117e121db12b0d29866a8ed92be"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/mvapl/seed_42/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "b6ca6964ca280d1ce1452f6614ef8cc85228f7d61941c17bdf9829e0b8914727"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/drone_mvapl_seed_42.json",
+          "size_bytes": 2349,
+          "sha256": "dc557b7a533d03520c0c0efff754a727fff99ffc7a5636cb13e549be6c9e8f58"
+        }
+      ]
+    },
+    {
+      "dataset": "drone",
+      "method": "arpl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/arpl/seed_42/run_manifest.json",
+          "size_bytes": 1273,
+          "sha256": "c90c0f321c1bc8a3390e442dfdc1723c1fc5adf4ba22557d1e7f8f02b7db5add"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/arpl/seed_42/cost.json",
+          "size_bytes": 782,
+          "sha256": "8c0749180188740b298a96dd9111ccd82da0c57179d1b9ce5beb0c3b641eefab"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/drone/arpl/seed_42/final_model.pt",
+          "size_bytes": 4456450,
+          "sha256": "d65aac88a18f7059fadc78aacd63389469b46501fef11ec95b950fb6bab39924"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/drone_arpl_seed_42.json",
+          "size_bytes": 2697,
+          "sha256": "766e92755160c5559803389063b8b0900bb777df3c446140b98f13853fac6cd3"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "ce",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/ce/seed_42/run_manifest.json",
+          "size_bytes": 1315,
+          "sha256": "ac5a2afa0305b3bbfbe0d3e4c725ec27f0bb4e648c840085ec1bc8010bd62911"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/ce/seed_42/cost.json",
+          "size_bytes": 769,
+          "sha256": "b6402bd3d46ca3a5d1e48192f02d16615a8c69c5dd9ed9015b13405093b9bf02"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/ce/seed_42/final_model.pt",
+          "size_bytes": 4456386,
+          "sha256": "9e2227884a3bac8c6beec3326f97060e8bc1d7faed3177a4fabfe81dc2f69fd3"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/robyns_ce_seed_42.json",
+          "size_bytes": 2975,
+          "sha256": "1882ed3f259ab559eb59c34b24ce27682cf498cd2a73244c48f2c20bf5cd580d"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "aopl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/aopl/seed_42/run_manifest.json",
+          "size_bytes": 1327,
+          "sha256": "4f3ee166773e4698ad49ef755ac27823115f690b16366e003171383953b37f64"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/aopl/seed_42/cost.json",
+          "size_bytes": 783,
+          "sha256": "bd3ffc7d0b480008943e3ec089e79e98dbeb02896a9c886ab3336b0e19aaa477"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/aopl/seed_42/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "d4a5d12b55950efa9aeadafaf4f1a2bc414d2509f4c2eeb67f538e877aa16e0d"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/robyns_aopl_seed_42.json",
+          "size_bytes": 2344,
+          "sha256": "b34f39d0137e512b0b5067bcd511a4edf5827fbae8c1cd53cad386ae8efdb91a"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "mvapl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/mvapl/seed_42/run_manifest.json",
+          "size_bytes": 1321,
+          "sha256": "3978c4577136e82610ade53b81728f4cff1e77c28d4467dd89e1cf398cfefa96"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/mvapl/seed_42/cost.json",
+          "size_bytes": 785,
+          "sha256": "3f3563e5bad31692e85f6998c5a5d32067aabdbe4ef0fdedacfc3de41a208d9b"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/mvapl/seed_42/final_model.pt",
+          "size_bytes": 4456578,
+          "sha256": "1ced4988e58bce336ca2e1a1f335068a42f5ca169c2a8b3b17b537f6e60fd84a"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/robyns_mvapl_seed_42.json",
+          "size_bytes": 2355,
+          "sha256": "f6eed47e4d83616713cf79fc906728d3fb327d2d8eae00463d6db43d7e00b364"
+        }
+      ]
+    },
+    {
+      "dataset": "robyns",
+      "method": "arpl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/arpl/seed_42/run_manifest.json",
+          "size_bytes": 1319,
+          "sha256": "73afa61b9f91d9946437cf6d5fe2cce84a8c45c472bce97f5ac7a7400a6fb261"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/arpl/seed_42/cost.json",
+          "size_bytes": 776,
+          "sha256": "c0fa1010076bd9cb85999056c7dbf158d70ad6796e246e5a073091f72ad4c7ac"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/robyns/arpl/seed_42/final_model.pt",
+          "size_bytes": 4456514,
+          "sha256": "b7cd10b6a3385835c09c55daa96e53d3651e80ab8ec7d09dbff75369c9e67c80"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/robyns_arpl_seed_42.json",
+          "size_bytes": 2704,
+          "sha256": "f4ff915afb17c189328e787731179a49edfda3937fb7f8c7c381c666d4a9ca0f"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "ce",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/ce/seed_42/run_manifest.json",
+          "size_bytes": 2445,
+          "sha256": "db53d6df3f627c55a81ba7f86c9158348588e1449146ae5758e7a0cbc0da8e99"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/ce/seed_42/cost.json",
+          "size_bytes": 774,
+          "sha256": "32ad3a8c25397994a9b8ddac2949bd34bdeda80420f7ca00aabce5d101853dcb"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/ce/seed_42/final_model.pt",
+          "size_bytes": 4638210,
+          "sha256": "753725633757fda1783aab4ffa272d2f5e41b581daee26c440ea114d8727cefd"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/wisig_ce_seed_42.json",
+          "size_bytes": 2946,
+          "sha256": "0861543918119b7a82b8df8910ec18f896ac17a1bf2b39a1620e6c3850626e1d"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "aopl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/aopl/seed_42/run_manifest.json",
+          "size_bytes": 2450,
+          "sha256": "cd4e00fee25889d1f3f2cbd221c93679659c01bbcff9a0e896415be74f13dcf8"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/aopl/seed_42/cost.json",
+          "size_bytes": 775,
+          "sha256": "0670f3a914b59b722e3705af094c3f9f726a7506add87bcc5c90863f1283fba1"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/aopl/seed_42/final_model.pt",
+          "size_bytes": 4638338,
+          "sha256": "f30eef8efabf11de17cadbc9729aebe1783c7390d120538839f190f5865d09a0"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/wisig_aopl_seed_42.json",
+          "size_bytes": 2340,
+          "sha256": "8aeb87b45f62a9fd48c669dab1c4f8a9d61eed52c81cee6a0ce5d1dcc5af64b8"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "mvapl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/mvapl/seed_42/run_manifest.json",
+          "size_bytes": 2460,
+          "sha256": "419d93a43f87da44f5e891b86abecd9deeccd5260ad11e3e8317507e754546fe"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/mvapl/seed_42/cost.json",
+          "size_bytes": 790,
+          "sha256": "5eec21a6d72a5bebeccea020cbbb9f072a317084120a848f7d46bd12c88722ae"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/mvapl/seed_42/final_model.pt",
+          "size_bytes": 4638402,
+          "sha256": "158d9ba82a479430ed3a68e87ace91ac5a53d7671d6da3877ee1c7e58c6953c7"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/wisig_mvapl_seed_42.json",
+          "size_bytes": 2345,
+          "sha256": "4a9bd02944cdff1dfd56f4f863b54f2bea5a64c7d86baac25979e7d35ec33d0e"
+        }
+      ]
+    },
+    {
+      "dataset": "wisig",
+      "method": "arpl",
+      "seed": 42,
+      "files": [
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/arpl/seed_42/run_manifest.json",
+          "size_bytes": 2449,
+          "sha256": "28f5a8d24f019710cb24366ac6a57eca5307929d7bbf84214a1ffb2e7d5e96bf"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/arpl/seed_42/cost.json",
+          "size_bytes": 784,
+          "sha256": "0093fabae8812c5546f34a8f245a0d801b675cc1b050605f45a71296f80a3c90"
+        },
+        {
+          "path": "artifacts/probe_runs/p3_cost_v1/wisig/arpl/seed_42/final_model.pt",
+          "size_bytes": 4637954,
+          "sha256": "4fdcaf5bdfbf68148e868848edc0058ab6c5a17e8fc3a584bcfcaaf959b6a4af"
+        },
+        {
+          "path": "artifacts/probe_results/p3_cost_v1/wisig_arpl_seed_42.json",
+          "size_bytes": 2696,
+          "sha256": "750cfc56492dd7a4cfcffe1a188361cd20b96096917341550fbd6fc518d0ac8b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Multi-View Augmented Positive Learning for Open-Set LoRa RF Fingerprinting under Measured Channel and Mobility Stress"
+message: "If you use this software, frozen manifests, or open-set RFFI protocols, please cite our IEEE Internet of Things Journal paper."
+type: software
+license: MIT
+authors:
+  - given-names: Bin
+    family-names: Wu
+    affiliation: "School of Electronic Engineering, Xidian University"
+    orcid: "https://orcid.org/0000-0003-2755-6706"
+  - given-names: Mengyuan
+    family-names: Qiu
+    email: myqiu555@outlook.com
+    affiliation: "School of Electronic Engineering, Xidian University"
+    orcid: "https://orcid.org/0009-0008-1856-6383"
+  - given-names: Peng
+    family-names: Li
+    affiliation: "School of Electronic Engineering, Xidian University"
+    orcid: "https://orcid.org/0009-0000-3749-8189"
+  - given-names: Ye
+    family-names: Liu
+    affiliation: "School of Electronic Engineering, Xidian University"
+    orcid: "https://orcid.org/0009-0000-9722-4059"
+  - given-names: Ke
+    family-names: Zhang
+    affiliation: "School of Electronic Engineering, Xidian University"
+    orcid: "https://orcid.org/0009-0001-3400-9201"

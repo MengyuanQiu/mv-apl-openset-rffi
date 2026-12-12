@@ -1,0 +1,106 @@
+{
+  "a4_matched_units": 54,
+  "a4_alignment_vs_primary_main_csv": {
+    "closed_set_target_acc": {
+      "enh_mean": 0.9328240740740741,
+      "main_csv_mean": 0.9328240740740741,
+      "max_abs_diff": 0.0008333333333333526,
+      "mean_diff": -2.05596856412066e-18
+    },
+    "prototype_known_acc": {
+      "enh_mean": 0.9430246913580248,
+      "main_csv_mean": 0.9430092592592594,
+      "max_abs_diff": 0.0008333333333335746,
+      "mean_diff": 1.543209876543451e-05
+    },
+    "open_set_AUROC": {
+      "enh_mean": 0.9196782021604939,
+      "main_csv_mean": 0.9196653067129631,
+      "max_abs_diff": 0.00024427083333333766,
+      "mean_diff": 1.2895447530870809e-05
+    },
+    "open_set_FPR95": {
+      "enh_mean": 0.31840277777777776,
+      "main_csv_mean": 0.3185416666666667,
+      "max_abs_diff": 0.006249999999999978,
+      "mean_diff": -0.00013888888888888593
+    },
+    "open_set_EER": {
+      "enh_mean": 0.1473804012345679,
+      "main_csv_mean": 0.14727237654320985,
+      "max_abs_diff": 0.0025000000000001132,
+      "mean_diff": 0.00010802469135802462
+    },
+    "unseen_enrollment_acc": {
+      "enh_mean": 0.8860185185185185,
+      "main_csv_mean": 0.8859953703703703,
+      "max_abs_diff": 0.0012499999999999734,
+      "mean_diff": 2.3148148148147656e-05
+    }
+  },
+  "a4_minus_a4c_18cluster_summary": {
+    "closed_set_target_acc": {
+      "mean": -0.007824074074074077,
+      "ci95_lower": -0.018781250000000006,
+      "ci95_upper": -0.0010802469135802492,
+      "cluster_std": 0.020399346839757977
+    },
+    "prototype_known_acc": {
+      "mean": -0.0078086419753086445,
+      "ci95_lower": -0.019722993827160498,
+      "ci95_upper": -0.0009104938271605004,
+      "cluster_std": 0.023161499417635678
+    },
+    "open_set_AUROC": {
+      "mean": 0.02012581018518521,
+      "ci95_lower": 0.010704503279320998,
+      "ci95_upper": 0.031527111545138896,
+      "cluster_std": 0.02330704839524761
+    },
+    "open_set_AUPR": {
+      "mean": 0.014342462262650343,
+      "ci95_lower": 0.008129378003338596,
+      "ci95_upper": 0.021201266170953442,
+      "cluster_std": 0.01482931619305822
+    },
+    "open_set_FPR95": {
+      "mean": -0.02085648148148148,
+      "ci95_lower": -0.053726851851851845,
+      "ci95_upper": 0.011875578703703699,
+      "cluster_std": 0.07207752048168152
+    },
+    "open_set_EER": {
+      "mean": -0.018769290123456787,
+      "ci95_lower": -0.03101871141975309,
+      "ci95_upper": -0.0076423611111111085,
+      "cluster_std": 0.0261223185249707
+    },
+    "OSCR": {
+      "mean": 0.013377025462962948,
+      "ci95_lower": 0.0001933215181327171,
+      "ci95_upper": 0.029138769290123413,
+      "cluster_std": 0.031580375151893984
+    },
+    "known_TAR_at_validation_q05": {
+      "mean": -0.07478395061728393,
+      "ci95_lower": -0.1183491512345679,
+      "ci95_upper": -0.03819444444444445,
+      "cluster_std": 0.0870701682179168
+    },
+    "unknown_FAR_at_validation_q05": {
+      "mean": -0.10775462962962962,
+      "ci95_lower": -0.15425983796296297,
+      "ci95_upper": -0.06083333333333334,
+      "cluster_std": 0.10492081309153774
+    },
+    "unseen_enrollment_acc": {
+      "mean": -0.026736111111111106,
+      "ci95_lower": -0.045140046296296296,
+      "ci95_upper": -0.010601273148148146,
+      "cluster_std": 0.037730297741298824
+    }
+  },
+  "a4c_final_model_checkpoint_count": 54,
+  "a4c_checkpoint_dir": "../biye_project/GR_DIR/code/lora_quant_fpga/runs/mv_apl_positive_target_single_factor_v1/A4C_raw_target_only_uniform",
+  "a4c_stress_coverage_status": "NOT_YET_EVALUATED_ON_STRESS (queued for Stage 2 T02 zero-training inference)"
+}

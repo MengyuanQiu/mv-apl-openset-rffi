@@ -1,0 +1,52 @@
+schema_version: rfexp-p3-cost-protocol-v1
+
+environment:
+  lock: configs/training_environment_lock_v1.yaml
+  execution: sequential_single_process
+  require_idle_gpu: true
+  concurrent_training_processes: 1
+
+matrix:
+  datasets: [drone, robyns, wisig]
+  methods: [ce, aopl, mvapl, arpl]
+  seed: 42
+
+training_benchmark:
+  optimizer_updates: 200
+  effective_anchors_per_update: 96
+  use_dataset_optimized_io: true
+  profile_timing: true
+  include_first_batch_and_worker_startup: true
+  report:
+    - seconds_per_optimizer_update
+    - data_wait_seconds_per_update
+    - forward_backward_seconds_per_update
+    - optimizer_seconds_per_update
+    - peak_allocated_vram
+    - peak_reserved_vram
+    - trainable_parameters
+
+encoder_benchmark:
+  logical_signals: 4096
+  warmup_batches: 10
+  input_resident_on_device: true
+  include_h5_io: false
+  include_host_to_device_copy: false
+  report: [signals_per_second, milliseconds_per_signal, peak_vram]
+
+scorer_benchmark:
+  backend: numpy_cpu
+  logical_groups: 10000
+  warmup_repeats: 1
+  timed_repeats: 5
+  report_fit_separately: true
+  scorers:
+    ce: [cosine, mahalanobis]
+    aopl: [cosine]
+    mvapl: [cosine]
+    arpl: [arpl_native, cosine]
+
+exclusions:
+  - accuracy and open-set metrics are not read during cost configuration
+  - query scores are not used to select batch size, workers, or method settings
+  - legacy Phase A and optimized Phase B wall times are not compared as method-only cost

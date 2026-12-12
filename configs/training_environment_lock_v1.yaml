@@ -1,0 +1,94 @@
+schema_version: rfexp-environment-lock-v1
+status: frozen-before-formal-training
+
+host_role: training-machine
+operating_system: Windows
+python: "3.8"
+
+gpu:
+  model: NVIDIA GeForce RTX 4090
+  memory_mib: 24564
+  driver: "560.94"
+  driver_reported_cuda_capability: "12.6"
+
+cuda_toolkit:
+  nvcc: "11.8.89"
+  release: "11.8"
+
+pytorch:
+  torch: "2.1.0+cu118"
+  torchvision: "0.16.0+cu118"
+  torchaudio: "2.1.0+cu118"
+  cuda_runtime: "11.8"
+  cudnn: 8700
+
+scientific_stack:
+  numpy: "1.24.4"
+  h5py: "3.9.0"
+  scipy: "1.10.1"
+  scikit_learn: "1.3.2"
+  pyyaml: "6.0.3"
+
+runtime_policy:
+  amp_fp16: true
+  cudnn_deterministic: true
+  cudnn_benchmark: false
+  allow_tf32: true
+  dataloader_workers: 0
+  pin_memory: true
+
+phase_b_performance_io_candidate:
+  status: requires-training-machine-probe-before-arpl
+  invariant_scientific_settings:
+    effective_anchors_per_update: 96
+    optimizer_updates_per_run: 8400
+    sampler_order_unchanged: true
+    tensor_values_unchanged: true
+  drone:
+    h5_cache_mib_per_worker: 256
+    h5_cache_slots: 10007
+    training_workers: 4
+    evaluation_workers: 2
+    prefetch_factor: 2
+  robyns:
+    h5_cache_mib_per_worker: 64
+    training_workers: 1
+    evaluation_workers: 1
+  wisig:
+    h5_cache_mib_per_worker: 32
+    training_workers: 1
+    evaluation_workers: 1
+  required_gates:
+    - artifacts/probe_results/drone_performance_probe_v1.json
+    - artifacts/probe_results/parallel_training_probe_v1.json
+
+frozen_batches:
+  drone:
+    classes_per_microbatch: 12
+    anchors_per_class: 2
+    microbatch_anchors: 24
+    gradient_accumulation: 4
+    effective_anchors: 96
+    evaluation_batch: 64
+  robyns:
+    classes_per_microbatch: 12
+    anchors_per_class: 8
+    microbatch_anchors: 96
+    gradient_accumulation: 1
+    effective_anchors: 96
+    evaluation_batch: 256
+  wisig:
+    classes_per_microbatch: 24
+    anchors_per_class: 4
+    microbatch_anchors: 96
+    gradient_accumulation: 1
+    effective_anchors: 96
+    evaluation_batch: 512
+
+change_control:
+  permitted_before_formal_run:
+    - Reduce a microbatch only after an OOM during resource probe and increase accumulation to preserve effective anchors.
+    - Change dataloader worker count only from I/O throughput evidence without reading query metrics.
+  forbidden_after_first_formal_run:
+    - Change effective batch or optimizer-update budget for only one method.
+    - Select runtime settings using unknown-query performance.

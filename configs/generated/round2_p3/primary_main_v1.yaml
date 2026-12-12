@@ -1,0 +1,40 @@
+experiment:
+  name: round2_p3_primary_main
+paths:
+  source_root: ../../../../LIvePool_LoRa_DataSet
+runtime:
+  num_workers: 0
+  cpu: false
+data:
+  normalize: instance_zscore
+  views:
+    residential: Dataset/Test/dataset_residential.h5
+    A: Dataset/Test/channel_problem/A.h5
+    B: Dataset/Test/channel_problem/B.h5
+    C: Dataset/Test/channel_problem/C.h5
+    D: Dataset/Test/channel_problem/D.h5
+    E: Dataset/Test/channel_problem/E.h5
+    F: Dataset/Test/channel_problem/F.h5
+  heldout_views: [A, B, C, D, E, F]
+  device_splits:
+    s0:
+      known: [31, 32, 33, 34, 35, 36]
+      unknown: [37, 38, 39, 40]
+    s1:
+      known: [31, 33, 35, 37, 39, 40]
+      unknown: [32, 34, 36, 38]
+    s2:
+      known: [32, 34, 36, 37, 38, 40]
+      unknown: [31, 33, 35, 39]
+  packet_plan:
+    train_count: 120
+    val_offset: 120
+    val_count: 40
+    proto_offset: 160
+    proto_count: 40
+    heldout_query_count: 200
+    unseen_enroll_count: 50
+eval:
+  batch_size: 128
+  validation_known_quantile: 0.05
+

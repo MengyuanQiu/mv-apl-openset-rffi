@@ -1,0 +1,136 @@
+schema_version: rfexp-p4-ablation-config-v1
+paths:
+  output_dir: artifacts/p4_ablation_runs/no_weighted_contrastive
+runtime:
+  python_major_minor: '3.8'
+  torch_version: 2.1.0+cu118
+  cuda_runtime: '11.8'
+  cudnn_version: 8700
+  gpu_name_contains: RTX 4090
+  minimum_gpu_memory_gib: 23.0
+  amp: true
+  cudnn_deterministic: true
+  cudnn_benchmark: false
+  allow_tf32: true
+datasets:
+  drone:
+    name: DroneRFb-DIR
+    h5: artifacts/h5/drone_rfb_dir_v1.h5
+    signal_length: 8192
+    known_classes: 12
+    io:
+      h5_cache_mib: 256
+      h5_cache_slots: 10007
+      training_workers: 4
+      evaluation_workers: 2
+      prefetch_factor: 2
+    sampler:
+      classes_per_microbatch: 12
+      anchors_per_class: 2
+      gradient_accumulation: 4
+  robyns:
+    name: Robyns-LoRa22-1MSPS
+    h5: artifacts/h5/robyns_lora22_v1.h5
+    signal_length: 1024
+    known_classes: 12
+    io:
+      h5_cache_mib: 64
+      h5_cache_slots: 4001
+      training_workers: 1
+      evaluation_workers: 1
+      prefetch_factor: 2
+    sampler:
+      classes_per_microbatch: 12
+      anchors_per_class: 8
+      gradient_accumulation: 1
+  wisig:
+    name: WiSig-ManyTx
+    h5: artifacts/h5/wisig_manytx_v1.h5
+    signal_length: 256
+    known_classes: 100
+    io:
+      h5_cache_mib: 32
+      h5_cache_slots: 2003
+      training_workers: 1
+      evaluation_workers: 1
+      prefetch_factor: 2
+    sampler:
+      classes_per_microbatch: 24
+      anchors_per_class: 4
+      gradient_accumulation: 1
+model:
+  embedding_dim: 512
+  base_dim: 64
+  dropout: 0.3
+training:
+  epochs: 200
+  optimizer_updates_per_epoch: 42
+  warmup_epochs: 10
+  weight_decay: 0.0001
+  min_lr: 1.0e-06
+  grad_clip: 5.0
+  num_workers: 0
+  pin_memory: true
+  methods:
+    ce:
+      lr: 0.001
+    aopl:
+      lr: 0.0003
+      w_supcon: 0.1
+      w_proto_margin: 0.05
+      temperature: 0.1
+      proto_margin: 0.1
+    mvapl:
+      lr: 0.0003
+      w_supcon: 0.0
+      w_proto_margin: 0.05
+      temperature: 0.07
+      proto_margin: 0.1
+      ce_aug_weight: 0.5
+      consistency_weight: 0.05
+    arpl:
+      lr: 0.0003
+      reciprocal_points_per_class: 1
+      temperature: 1.0
+      radius_weight: 0.1
+      radius_init: 0.0
+augmentation:
+  phase_probability: 0.5
+  amplitude_probability: 0.5
+  amplitude_range:
+  - 0.85
+  - 1.2
+  cfo_probability: 0.5
+  cfo_range:
+  - -0.01
+  - 0.01
+  awgn_probability: 0.5
+  snr_db_range:
+  - 18.0
+  - 35.0
+  shift_probability: 0.3
+  shift_samples:
+    drone: 32
+    robyns: 4
+    wisig: 1
+evaluation:
+  batch_size:
+    drone: 64
+    robyns: 256
+    wisig: 512
+  num_workers: 0
+  threshold_known_quantile: 0.05
+  bootstrap_replicates: 2000
+  save_embeddings: true
+seeds:
+- 42
+- 2024
+- 3407
+p4_ablation:
+  variant: no_weighted_contrastive
+  base_config: configs/experiment_v1.yaml
+  single_variable_changes:
+    training.methods.mvapl:
+      w_supcon: 0.0
+    augmentation: {}
+  query_metrics_select_checkpoint: false

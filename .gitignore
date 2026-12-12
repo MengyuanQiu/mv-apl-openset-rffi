@@ -1,0 +1,39 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Raw third-party datasets & binary caches (never commit or redistribute)
+*.h5
+*.hdf5
+*.mat
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.bson
+*.bson.gz
+*.sigmf-data
+
+# Model checkpoints & large runtime artifacts (attach via GitHub Releases instead)
+*.pt
+*.pth
+*.ckpt
+*.bin
+artifacts/h5/
+artifacts/runs/
+artifacts/logs/
+artifacts/round3_r2/
+tmp/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.gdoc
+*.gsheet
+*.gslides
+*.swp
+*.swo

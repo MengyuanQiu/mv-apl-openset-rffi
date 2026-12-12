@@ -1,0 +1,164 @@
+{
+  "schema_version": "rfexp-phase-c-p1-p2-freeze-v1",
+  "status": "frozen",
+  "protocol": {
+    "p1_replicates": 10000,
+    "p2_quantiles": [
+      0.01,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "datasets": [
+      "drone",
+      "robyns",
+      "wisig"
+    ],
+    "seeds": [
+      42,
+      2024,
+      3407
+    ]
+  },
+  "integrity": {
+    "p1": {
+      "method_alignment_checks": 45,
+      "case_counts": {
+        "drone": 3,
+        "robyns": 4,
+        "wisig": 6
+      },
+      "detail_row_count": 975,
+      "aggregate_row_count": 300,
+      "all_seed_row_count": 75
+    },
+    "p2": {
+      "cache_load_count": 36,
+      "scorer_reconstruction_count": 54,
+      "audit_row_count": 54,
+      "audit_failures": 0,
+      "detail_row_count": 936,
+      "summary_row_count": 1536,
+      "score_tolerance": 0.001
+    }
+  },
+  "code_and_protocol": [
+    {
+      "path": "README.md",
+      "size_bytes": 7363,
+      "sha256": "cb2f20134c9648bee0243ddc9913ccc196d65e32db68b4d7486dee688c8accf2"
+    },
+    {
+      "path": "configs/analysis_phase_c_v1.yaml",
+      "size_bytes": 1604,
+      "sha256": "fa6f020c5ef6dfdb6239b548c032eb57a2a685e1adf1c8b94c678612e05556d0"
+    },
+    {
+      "path": "rfexp/bootstrap.py",
+      "size_bytes": 9998,
+      "sha256": "87e9c8656644b5b56c623206a094e3b4079f800e417b32d30f7f17a9f33b366e"
+    },
+    {
+      "path": "rfexp/cached_analysis.py",
+      "size_bytes": 6574,
+      "sha256": "8eba85d3bb4e33382d04479a975ad660b24f4fade9dfdee03660d54cc55e17a6"
+    },
+    {
+      "path": "rfexp/config.py",
+      "size_bytes": 1594,
+      "sha256": "b7ffcaf24a2cf8953d6186467eec21aad8d9624741778adca16380737dc29ab2"
+    },
+    {
+      "path": "rfexp/evaluate.py",
+      "size_bytes": 17276,
+      "sha256": "79507d16a046421f993de63a0dfecc2728726927c0885b1a70456eb3af062ea9"
+    },
+    {
+      "path": "rfexp/metrics.py",
+      "size_bytes": 4804,
+      "sha256": "29c0a4918d3cffcbb2081e82a22137677b1bdfecd96a3336db55f10d5e31e61b"
+    },
+    {
+      "path": "rfexp/utils.py",
+      "size_bytes": 4628,
+      "sha256": "88e5ebf2761ddedd701ead8be35057a370abfea8bd882b978513af4e5f86e4e3"
+    },
+    {
+      "path": "tools/run_p1_bootstrap.py",
+      "size_bytes": 16486,
+      "sha256": "6572b0eb79aed8565623204a6e7111649b9cf82e707bdc35415e8c132166fb57"
+    },
+    {
+      "path": "tools/run_p2_threshold_sensitivity.py",
+      "size_bytes": 13507,
+      "sha256": "b136a29d6b13502cf121aea46148bd81f486ee6692d2043f5b586451dd20cdcb"
+    },
+    {
+      "path": "tools/report_phase_c.py",
+      "size_bytes": 10931,
+      "sha256": "5191634741a4fba61978cff111479807c4a77daa4fb4ce193476bfb28f0a7ce8"
+    },
+    {
+      "path": "tools/freeze_phase_c.py",
+      "size_bytes": 3702,
+      "sha256": "d7be09b93565657ed485d3821cfe88e6d79c34b545a86b3ae3173afc71b96f47"
+    },
+    {
+      "path": "tests/test_phase_c.py",
+      "size_bytes": 3339,
+      "sha256": "7988fad38d118f35a5c93d66a06a7dd5795e031d51be19116e7fa424ec457d54"
+    },
+    {
+      "path": "scripts/run_phase_c_p1_p2.ps1",
+      "size_bytes": 1498,
+      "sha256": "39f72b6c7e883539ea74d444e0ced4d1d075ef411177d69092ff431bcd80e02e"
+    },
+    {
+      "path": "phase_c_p1_p2_result_report_v1.md",
+      "size_bytes": 6470,
+      "sha256": "28dff65f9d8bb7e44e8c0f10d2c648ed9c5591d8a77364a53fed9558b0c1ee95"
+    }
+  ],
+  "results": [
+    {
+      "path": "artifacts/results/p1_paired_bootstrap_detail_v1.csv",
+      "size_bytes": 258693,
+      "sha256": "e6459d7811c27774d34232ccc418ab2f08d1e5f4bb5de02a2ed1792ad14301a2"
+    },
+    {
+      "path": "artifacts/results/p1_paired_bootstrap_aggregate_v1.csv",
+      "size_bytes": 75293,
+      "sha256": "97b541e4b049a56fd7db026b3a68ba7962dd1aae5d0345837f016d2fab398bb9"
+    },
+    {
+      "path": "artifacts/results/p1_paired_bootstrap_v1.json",
+      "size_bytes": 1712,
+      "sha256": "03bd8eb1bbb5bdb8147825621bae45b453e73e1cc2e7b52824e4f85115bf1b7f"
+    },
+    {
+      "path": "artifacts/results/p2_threshold_sensitivity_detail_v1.csv",
+      "size_bytes": 155113,
+      "sha256": "a069c847ad59c2ff0f9d8bc23dc1d6e1a0493b195352590d25c5da490ec87c04"
+    },
+    {
+      "path": "artifacts/results/p2_threshold_sensitivity_summary_v1.csv",
+      "size_bytes": 229138,
+      "sha256": "3140d7866a50a8dd252f78393f3c76259ad92714bd5554eb3da6244def7f5af6"
+    },
+    {
+      "path": "artifacts/results/p2_cache_reconstruction_audit_v1.csv",
+      "size_bytes": 6525,
+      "sha256": "47fd5c03cb32f87f63a9996eab2bacc1e2eadcb7478c9a597acd7469432e3190"
+    },
+    {
+      "path": "artifacts/results/p2_threshold_sensitivity_v1.json",
+      "size_bytes": 1552,
+      "sha256": "49ed8348cd607495055145bacf129de4ab882f605dd3e6fabeeb7f5db73a2d03"
+    },
+    {
+      "path": "artifacts/results/phase_c_p1_p2_analysis_v1.json",
+      "size_bytes": 3297,
+      "sha256": "ce41d3d58f5f6f19e2924c1c17e4812ac59fd35bbdcb4f5963251a975bc5c651"
+    }
+  ]
+}
