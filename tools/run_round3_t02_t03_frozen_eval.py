@@ -49,13 +49,9 @@ DZZ_RUNS_ROOT = (
     / "iotj_pv_sipl_causal_ablation_full"
 )
 A4C_RUNS_ROOT = (
-    PROJECT_ROOT.parent
-    / "biye_project"
-    / "GR_DIR"
-    / "code"
-    / "lora_quant_fpga"
-    / "runs"
-    / "mv_apl_positive_target_single_factor_v1"
+    PROJECT_ROOT
+    / "artifacts"
+    / "checkpoints"
     / "A4C_raw_target_only_uniform"
 )
 
@@ -64,8 +60,16 @@ CACHE_ROOT = PROJECT_ROOT / "artifacts" / "round3_r2" / (PROTOCOL_ID + "_cache")
 T02_OUT_DIR = PROJECT_ROOT / "artifacts" / "round3_r2" / "t02_frozen_eval"
 T03_OUT_DIR = PROJECT_ROOT / "artifacts" / "round3_r2" / "t03_enrollment"
 
-MAIN_CSV = PROJECT_ROOT / "Article" / "revision_materials" / "source_results" / "primary_ablation_main_v1.csv"
-STRESS_CSV = PROJECT_ROOT / "Article" / "revision_materials" / "source_results" / "primary_ablation_stress_v1.csv"
+
+def _resolve_frozen_csv(filename: str) -> Path:
+    public_path = PROJECT_ROOT / "results" / "frozen_benchmark" / filename
+    if public_path.is_file():
+        return public_path
+    return PROJECT_ROOT / "Article" / "revision_materials" / "source_results" / filename
+
+
+MAIN_CSV = _resolve_frozen_csv("primary_ablation_main_v1.csv")
+STRESS_CSV = _resolve_frozen_csv("primary_ablation_stress_v1.csv")
 T01_OSCR_CSV = PROJECT_ROOT / "artifacts" / "round3_r2" / "t01_stats" / "t01_a5_unit_oscr_audit.csv"
 
 VIEW_PATHS: Dict[str, str] = {
@@ -953,12 +957,22 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--no-resume", action="store_true", help="Recompute units even if cache JSON already exists")
     parser.add_argument("--aggregate-only", action="store_true", help="Skip inference and aggregate existing unit caches")
     parser.add_argument("--check-replay", action="store_true", help="Require frozen Main/Stress AUROC parity for A2 and A5")
+    parser.add_argument("--lora-root", default=None, help="Path to Liverpool LoRa dataset root (default: ../LIvePool_LoRa_DataSet)")
+    parser.add_argument("--dzz-runs-root", default=None, help="Path to extracted A1/A2/A4/A5 checkpoints directory")
+    parser.add_argument("--a4c-root", default=None, help="Path to extracted A4C_raw_target_only_uniform checkpoints directory")
     parser.add_argument("--cpu", action="store_true")
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
+    global LORA_SOURCE_ROOT, DZZ_RUNS_ROOT, A4C_RUNS_ROOT
+    if args.lora_root:
+        LORA_SOURCE_ROOT = Path(args.lora_root).resolve()
+    if args.dzz_runs_root:
+        DZZ_RUNS_ROOT = Path(args.dzz_runs_root).resolve()
+    if args.a4c_root:
+        A4C_RUNS_ROOT = Path(args.a4c_root).resolve()
     methods = [m.strip() for m in args.methods.split(",") if m.strip()]
     if not methods or len(methods) != len(set(methods)):
         raise ValueError("Use a nonempty list of unique methods")

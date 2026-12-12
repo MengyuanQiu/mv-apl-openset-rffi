@@ -21,9 +21,16 @@ if str(PROJECT_ROOT) not in sys.path:
 from tools.compute_primary_oscr import open_set_classification_rate  # noqa: E402
 
 
+def _resolve_frozen_csv(filename: str) -> Path:
+    public_path = PROJECT_ROOT / "results" / "frozen_benchmark" / filename
+    if public_path.is_file():
+        return public_path
+    return PROJECT_ROOT / "Article" / "revision_materials" / "source_results" / filename
+
+
 OUTPUT_DIR = PROJECT_ROOT / "artifacts" / "round3_r2" / "t01_stats"
-MAIN_CSV = PROJECT_ROOT / "Article" / "revision_materials" / "source_results" / "primary_ablation_main_v1.csv"
-STRESS_CSV = PROJECT_ROOT / "Article" / "revision_materials" / "source_results" / "primary_ablation_stress_v1.csv"
+MAIN_CSV = _resolve_frozen_csv("primary_ablation_main_v1.csv")
+STRESS_CSV = _resolve_frozen_csv("primary_ablation_stress_v1.csv")
 
 DZZ_MAIN_DIR = (
     PROJECT_ROOT.parent
@@ -42,13 +49,7 @@ DZZ_STRESS_DIR = (
     / "iotj_pv_sipl_causal_ablation_full_stress_eval_only"
 )
 
-BIYE_GR_RUNS = PROJECT_ROOT.parent / "biye_project" / "GR_DIR" / "code" / "lora_quant_fpga" / "runs"
-PTQ_CONFIRM_DIR = BIYE_GR_RUNS / "ptq_confirmation"
-STRESS_CONFIRM_DIR = BIYE_GR_RUNS / "stress_quantization_confirmation"
-ENH_RESULTS_DIR = BIYE_GR_RUNS / "evidence" / "enhancement_v1_results"
-A4C_CKPT_DIR = BIYE_GR_RUNS / "mv_apl_positive_target_single_factor_v1" / "A4C_raw_target_only_uniform"
-FP32_PROFILE_DIR = BIYE_GR_RUNS / "fp32_deployment_profile"
-
+A4C_CKPT_DIR = PROJECT_ROOT / "artifacts" / "checkpoints" / "A4C_raw_target_only_uniform"
 ARTIFACTS_RESULTS = PROJECT_ROOT / "artifacts" / "results"
 
 BOOTSTRAP_REPLICATES = 10000

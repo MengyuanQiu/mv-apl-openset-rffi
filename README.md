@@ -122,7 +122,7 @@ python tools/run_round3_primary_lora_train.py --task t04
 python tools/run_round3_primary_lora_train.py --task t05
 
 # T06: Converged primary LogitNorm (tau=0.20) and external LogitNorm (tau=0.04)
-python tools/run_round3_t06_primary_v2.py
+python tools/run_round3_t06_primary_v2.py --tau 0.20 --out-dir artifacts/round3_r2/t06_logitnorm_primary_tau020
 python tools/run_round3_t06_logitnorm_external.py
 
 # T07: Strictly interleaved real-checkpoint receiver timing across B={1,32,256} and P={6,12,100}

@@ -3,3 +3,19 @@
 *.png binary
 *.pdf binary
 *.zip binary
+
+# Preserve exact bytes (original line endings) for SHA-256-locked frozen protocol files
+*.sha256 -text
+revision_open_set_protocol_v1.md -text
+revision_experiment_matrix_v1.csv -text
+external_dataset_local_audit_v1.md -text
+preprocessing_v1.yaml -text
+drone_identity_split_v1.csv -text
+robyns_identity_split_v1.csv -text
+wisig_identity_split_v1.csv -text
+wisig_receiver_split_v1.csv -text
+drone_file_manifest_v1.csv -text
+drone_manifest_v1.csv -text
+robyns_manifest_v1.csv -text
+wisig_manifest_v1.csv -text
+protocol_audit_v1.json -text
