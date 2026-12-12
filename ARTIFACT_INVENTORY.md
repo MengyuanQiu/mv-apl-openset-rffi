@@ -15,7 +15,8 @@ All paths below are relative to the public GitHub repository root. Per third-par
   - `protocol_identity_splits_v1.sha256` (identity and receiver split manifests)
   - `protocol_bundle_v1.sha256` (complete 13-file frozen protocol bundle)
   - `converted_h5_v1.sha256` (verified full-file SHA-256 digests of `drone_rfb_dir_v1.h5`, `robyns_lora22_v1.h5`, and `wisig_manytx_v1.h5`)
-  - `project_code_v1.sha256` (frozen codebase snapshot)
+  - `public_release_code_v1.sha256` (verified 124-file SHA-256 manifest for the current public release code/configs)
+  - `project_code_v1.sha256` (historical Phase A--C full-workspace snapshot, retained for provenance)
   - Processed per-sample `sample_sha256` fields inside `robyns_manifest_v1.csv` and `wisig_manifest_v1.csv`
   - `tools/compute_raw_dataset_sha256.py` (deterministic utility to compute and verify `raw_source_files_v1.sha256` over local raw third-party archives without redistributing raw data)
 

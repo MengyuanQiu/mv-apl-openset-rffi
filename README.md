@@ -53,6 +53,7 @@ To maintain strict scientific provenance, the repository explicitly separates:
 ├── requirements*.txt                      # Python 3.8+ and locked CUDA 11.8 environment pins
 ├── rfbench/                               # External dataset HDF5 conversion and integrity validator
 ├── rfexp/                                 # Training, prototype/Mahalanobis/native scoring, bootstrap
+├── radar_rffi_sim/                        # Primary Liverpool LoRa encoder, data, and augmentation modules
 ├── configs/                               # Frozen benchmark and labeled diagnostic YAML configs
 ├── scripts/                               # Cross-platform (.sh / .ps1) execution wrappers
 ├── tools/                                 # Statistical, replay, enrollment, LogitNorm, and timing scripts
