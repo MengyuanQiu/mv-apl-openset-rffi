@@ -52,6 +52,31 @@ class Round3GateTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Missing 36 jobs"):
                 train.aggregate_task("t04", Path(tmp))
 
+    def test_custom_checkpoint_paths_rebuild_method_specs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            custom_dzz = root / "custom_dzz"
+            custom_a4c = root / "custom_a4c"
+            specs = ev.build_method_specs(custom_dzz, custom_a4c)
+            self.assertEqual(specs["A1"][1], custom_dzz / "A1_sampler_matched_supcon_aopl")
+            self.assertEqual(specs["A5"][1], custom_dzz / "A5_mv_aug_positive_weighted")
+            self.assertEqual(specs["A4C"][1], custom_a4c)
+
+    def test_t01_public_mode_runs_on_frozen_csvs(self):
+        from tools import run_round3_t01_stats as t01
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp) / "t01_out"
+            t01.main(["--mode", "public", "--out-dir", str(out_dir)])
+            for fn in (
+                "t01_18cluster_paired_ci.csv",
+                "t01_variance_decomposition.csv",
+                "t01_per_view_breakdown.csv",
+                "t01_per_split_breakdown.csv",
+                "t01_manifest.json",
+            ):
+                self.assertTrue((out_dir / fn).is_file(), msg="Missing {}".format(fn))
+
     @unittest.skipIf(verify is None, "Internal transfer-size staging script omitted from public release")
     def test_transfer_exact_size_and_partial_rejection(self):
         with tempfile.TemporaryDirectory() as tmp:

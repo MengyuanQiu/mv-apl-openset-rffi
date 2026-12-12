@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import csv
 import glob
 import hashlib
@@ -51,6 +52,12 @@ DZZ_STRESS_DIR = (
 
 A4C_CKPT_DIR = PROJECT_ROOT / "artifacts" / "checkpoints" / "A4C_raw_target_only_uniform"
 ARTIFACTS_RESULTS = PROJECT_ROOT / "artifacts" / "results"
+
+# Optional legacy internal archive paths (used only in --mode full)
+PTQ_CONFIRM_DIR: Optional[Path] = None
+STRESS_CONFIRM_DIR: Optional[Path] = None
+ENH_RESULTS_DIR: Optional[Path] = None
+FP32_PROFILE_DIR: Optional[Path] = None
 
 BOOTSTRAP_REPLICATES = 10000
 BOOTSTRAP_BASE_SEED = 20261205
@@ -1091,18 +1098,96 @@ def run_module7_7scorer_audit(df_main: pd.DataFrame, df_stress_raw: pd.DataFrame
     return payload
 
 
-def main() -> None:
+def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Run T01 18-cluster paired bootstrap, variance decomposition, and per-view/split breakdowns."
+    )
+    parser.add_argument(
+        "--mode",
+        choices=("public", "full"),
+        default="public",
+        help="'public' (default) runs Modules 1-2 from frozen public CSVs; 'full' also runs legacy NPZ/DZZ/cost audits.",
+    )
+    parser.add_argument(
+        "--out-dir",
+        default=None,
+        help="Optional output directory (default: artifacts/round3_r2/t01_stats).",
+    )
+    parser.add_argument(
+        "--legacy-root",
+        default=None,
+        help="Optional root containing legacy NPZ/profiling subdirs (ptq_confirmation, stress_quantization_confirmation, evidence/enhancement_v1_results, fp32_deployment_profile) for --mode full.",
+    )
+    return parser.parse_args(argv)
+
+
+def main(argv: Optional[Sequence[str]] = None) -> None:
+    args = parse_args(argv)
+    global OUTPUT_DIR, PTQ_CONFIRM_DIR, STRESS_CONFIRM_DIR, ENH_RESULTS_DIR, FP32_PROFILE_DIR
+    if args.out_dir:
+        OUTPUT_DIR = Path(args.out_dir).resolve()
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df_main, df_stress_raw = _load_unit_tables()
-    main_cache, stress_cache = _load_npz_caches()
 
     m1_rows, m1_summary = run_module1_18cluster_bootstrap(df_main, df_stress_raw)
     m2_var, m2_view, m2_split = run_module2_variance_and_breakdowns(df_main, df_stress_raw)
-    m3_rows, m3_audit = run_module3_stress_by_condition(df_stress_raw, stress_cache)
-    m4_audit = run_module4_a5_npz_analysis(df_main, df_stress_raw, main_cache, stress_cache)
-    m5_wall, m5_audit = run_module5_cost_audit()
-    m6_audit = run_module6_a4_a4c_audit(df_main)
-    m7_audit = run_module7_7scorer_audit(df_main, df_stress_raw)
+
+    manifest: Dict[str, Any] = {
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "mode": args.mode,
+        "bootstrap_replicates": BOOTSTRAP_REPLICATES,
+        "bootstrap_base_seed": BOOTSTRAP_BASE_SEED,
+        "public_reproduced_outputs": [
+            "t01_18cluster_paired_ci.csv",
+            "t01_18cluster_paired_summary.json",
+            "t01_variance_decomposition.csv",
+            "t01_per_view_breakdown.csv",
+            "t01_per_split_breakdown.csv",
+        ],
+        "m1_row_count": len(m1_rows),
+        "m2_variance_rows": len(m2_var),
+        "m2_view_rows": len(m2_view),
+        "m2_split_rows": len(m2_split),
+    }
+
+    if args.mode == "full":
+        if not args.legacy_root:
+            raise ValueError("--mode full requires --legacy-root pointing to historical NPZ/profiling archives.")
+        legacy_root = Path(args.legacy_root).resolve()
+        PTQ_CONFIRM_DIR = legacy_root / "ptq_confirmation"
+        STRESS_CONFIRM_DIR = legacy_root / "stress_quantization_confirmation"
+        ENH_RESULTS_DIR = legacy_root / "evidence" / "enhancement_v1_results"
+        FP32_PROFILE_DIR = legacy_root / "fp32_deployment_profile"
+
+        main_cache, stress_cache = _load_npz_caches()
+        m3_rows, m3_audit = run_module3_stress_by_condition(df_stress_raw, stress_cache)
+        m4_audit = run_module4_a5_npz_analysis(df_main, df_stress_raw, main_cache, stress_cache)
+        m5_wall, m5_audit = run_module5_cost_audit()
+        m6_audit = run_module6_a4_a4c_audit(df_main)
+        m7_audit = run_module7_7scorer_audit(df_main, df_stress_raw)
+        manifest.update(
+            {
+                "m3_stress_condition_rows": len(m3_rows),
+                "m3_npz_vs_dzz_audit": m3_audit,
+                "m4_a5_npz_audit": m4_audit,
+                "m5_wall_time_methods": len(m5_wall),
+                "m6_a4c_checkpoints": m6_audit["a4c_final_model_checkpoint_count"],
+                "m7_7scorer_rows": m7_audit["row_count"],
+            }
+        )
+    else:
+        manifest["skipped_full_only_modules"] = [
+            "module3_stress_by_condition_npz_audit",
+            "module4_a5_npz_per_device_analysis",
+            "module5_historical_wall_time_and_profile_audit",
+            "module6_legacy_a4_a4c_alignment_audit",
+            "module7_legacy_7scorer_audit",
+        ]
+        manifest["note"] = (
+            "Public mode reproduces 18-cluster paired bootstrap CIs, variance decomposition, "
+            "per-view (Table S27), and per-split/leave-one-split-out breakdowns from frozen public CSVs. "
+            "Precomputed full-archive outputs are archived under results/post_freeze_diagnostics/t01_stats/."
+        )
 
     # Validate finite values across all generated CSVs (except expected NaN in non-A5 OSCR rows of m3)
     for csv_path in sorted(OUTPUT_DIR.glob("*.csv")):
@@ -1115,23 +1200,8 @@ def main() -> None:
         else:
             _validate_finite_csv(csv_path)
 
-    manifest = {
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
-        "bootstrap_replicates": BOOTSTRAP_REPLICATES,
-        "bootstrap_base_seed": BOOTSTRAP_BASE_SEED,
-        "m1_row_count": len(m1_rows),
-        "m2_variance_rows": len(m2_var),
-        "m2_view_rows": len(m2_view),
-        "m2_split_rows": len(m2_split),
-        "m3_stress_condition_rows": len(m3_rows),
-        "m3_npz_vs_dzz_audit": m3_audit,
-        "m4_a5_npz_audit": m4_audit,
-        "m5_wall_time_methods": len(m5_wall),
-        "m6_a4c_checkpoints": m6_audit["a4c_final_model_checkpoint_count"],
-        "m7_7scorer_rows": m7_audit["row_count"],
-    }
     _atomic_write_text(OUTPUT_DIR / "t01_manifest.json", json.dumps(manifest, indent=2))
-    print("T01 completed successfully. Summary:")
+    print("T01 completed successfully ({} mode). Summary:".format(args.mode))
     print(json.dumps(manifest, indent=2))
 
 

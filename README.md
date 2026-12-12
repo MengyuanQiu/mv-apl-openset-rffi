@@ -48,7 +48,8 @@ To maintain strict scientific provenance, the repository explicitly separates:
 ├── protocol_identity_splits_v1.sha256     # SHA-256 digests for split tables
 ├── protocol_bundle_v1.sha256              # SHA-256 digests for the 13-file protocol bundle
 ├── converted_h5_v1.sha256                 # SHA-256 digests for converted external HDF5 files
-├── project_code_v1.sha256                 # SHA-256 digests for frozen Phase A--C code snapshot
+├── public_release_code_v1.sha256          # SHA-256 digests for current public release code/configs
+├── project_code_v1.sha256                 # Historical Phase A--C full-workspace snapshot (provenance only)
 ├── requirements*.txt                      # Python 3.8+ and locked CUDA 11.8 environment pins
 ├── rfbench/                               # External dataset HDF5 conversion and integrity validator
 ├── rfexp/                                 # Training, prototype/Mahalanobis/native scoring, bootstrap
@@ -111,10 +112,12 @@ python -m unittest discover -s tests -v
 ### Primary Liverpool Replay, Full-Bank Enrollment, and R1 Controls (`T01`--`T07`)
 With locked checkpoints placed per [`CHECKPOINTS.md`](CHECKPOINTS.md):
 ```bash
-# T01: 18-cluster paired bootstrap, variance decomposition, per-device/view tables, wall-time audit
+# T01: 18-cluster paired bootstrap, variance decomposition, per-view (Table S27), and per-split/LOSO stats
+# (default --mode public runs directly from results/frozen_benchmark/primary_ablation_*_v1.csv)
 python tools/run_round3_t01_stats.py
 
 # T02 & T03: Frozen operating-point replay (A1, A2, A4, A4C, A5) & full-bank 8/10-prototype enrollment
+# (pass --dzz-runs-root and --a4c-root if checkpoints are extracted to custom paths)
 python tools/run_round3_t02_t03_frozen_eval.py --batch-size 256 --check-replay
 
 # T04 & T05: Additional split-view transform-removal (s1, s2) and 6-rotation file-isolated controls

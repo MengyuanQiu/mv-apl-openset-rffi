@@ -99,13 +99,17 @@ STRESS_VIEWS: Tuple[str, ...] = (
 SPLITS: Tuple[str, ...] = ("s0", "s1", "s2")
 SEEDS: Tuple[int, ...] = (42, 2024, 3407)
 
-METHOD_SPECS: Dict[str, Tuple[str, Path]] = {
-    "A1": ("A1_sampler_matched_supcon_aopl", DZZ_RUNS_ROOT / "A1_sampler_matched_supcon_aopl"),
-    "A2": ("A2_sampler_aug_ce_no_pos", DZZ_RUNS_ROOT / "A2_sampler_aug_ce_no_pos"),
-    "A5": ("A5_mv_aug_positive_weighted", DZZ_RUNS_ROOT / "A5_mv_aug_positive_weighted"),
-    "A4": ("A4_mv_aug_positive_uniform", DZZ_RUNS_ROOT / "A4_mv_aug_positive_uniform"),
-    "A4C": ("A4C_raw_target_only_uniform", A4C_RUNS_ROOT),
-}
+def build_method_specs(dzz_runs_root: Path, a4c_runs_root: Path) -> Dict[str, Tuple[str, Path]]:
+    return {
+        "A1": ("A1_sampler_matched_supcon_aopl", dzz_runs_root / "A1_sampler_matched_supcon_aopl"),
+        "A2": ("A2_sampler_aug_ce_no_pos", dzz_runs_root / "A2_sampler_aug_ce_no_pos"),
+        "A5": ("A5_mv_aug_positive_weighted", dzz_runs_root / "A5_mv_aug_positive_weighted"),
+        "A4": ("A4_mv_aug_positive_uniform", dzz_runs_root / "A4_mv_aug_positive_uniform"),
+        "A4C": ("A4C_raw_target_only_uniform", a4c_runs_root),
+    }
+
+
+METHOD_SPECS: Dict[str, Tuple[str, Path]] = build_method_specs(DZZ_RUNS_ROOT, A4C_RUNS_ROOT)
 
 ENROLL_SIZES: Tuple[int, ...] = (1, 5, 10, 20, 50)
 ENROLL_SUBSET_REPEATS = 10
@@ -966,13 +970,14 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    global LORA_SOURCE_ROOT, DZZ_RUNS_ROOT, A4C_RUNS_ROOT
+    global LORA_SOURCE_ROOT, DZZ_RUNS_ROOT, A4C_RUNS_ROOT, METHOD_SPECS
     if args.lora_root:
         LORA_SOURCE_ROOT = Path(args.lora_root).resolve()
     if args.dzz_runs_root:
         DZZ_RUNS_ROOT = Path(args.dzz_runs_root).resolve()
     if args.a4c_root:
         A4C_RUNS_ROOT = Path(args.a4c_root).resolve()
+    METHOD_SPECS = build_method_specs(DZZ_RUNS_ROOT, A4C_RUNS_ROOT)
     methods = [m.strip() for m in args.methods.split(",") if m.strip()]
     if not methods or len(methods) != len(set(methods)):
         raise ValueError("Use a nonempty list of unique methods")
