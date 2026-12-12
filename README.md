@@ -112,8 +112,9 @@ python -m unittest discover -s tests -v
 ### Primary Liverpool Replay, Full-Bank Enrollment, and R1 Controls (`T01`--`T07`)
 With locked checkpoints placed per [`CHECKPOINTS.md`](CHECKPOINTS.md):
 ```bash
-# T01: 18-cluster paired bootstrap, variance decomposition, per-view (Table S27), and per-split/LOSO stats
-# (default --mode public runs directly from results/frozen_benchmark/primary_ablation_*_v1.csv)
+# T01: 18-cluster paired bootstrap, variance decomposition, per-view (Table S27), and per-split summaries
+# (default --mode public runs directly from results/frozen_benchmark/primary_ablation_*_v1.csv;
+#  leave-one-split-out A5-A2 AUROC sensitivity is obtained by averaging the remaining two splits from t01_per_split_summary.csv)
 python tools/run_round3_t01_stats.py
 
 # T02 & T03: Frozen operating-point replay (A1, A2, A4, A4C, A5) & full-bank 8/10-prototype enrollment

@@ -13,7 +13,7 @@ To keep the Git source tree lightweight while preserving full bit-level reproduc
 
 ## 2. Verifying Frozen Replay (`T02` & `T03`)
 
-After extracting the primary checkpoints, run the frozen-checkpoint replay gate to confirm agreement within $\le 4 \times 10^{-4}$ against historical primary tables across all 54 split--view--seed units:
+After extracting the primary checkpoints, run the frozen-checkpoint replay gate. The replay gate verifies that the maximum absolute per-unit AUROC deviation for A2 and A5 does not exceed `0.001` across matched Main and Stress evaluations (observed max Main AUROC deviation: `4.04e-4` for A5, `4.29e-4` for A2):
 
 ```bash
 python tools/run_round3_t02_t03_frozen_eval.py --batch-size 256 --check-replay
